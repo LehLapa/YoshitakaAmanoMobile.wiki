@@ -1,6 +1,7 @@
 Bem-vindo à wiki da aplicação mobile de Yoshitaka Amano!
 
-![image](https://github.com/user-attachments/assets/0b39b603-0f38-464a-871d-0454da62b0ff) <br>
+<img width="500" src="https://github.com/user-attachments/assets/1901c3e7-364c-4335-8231-1d8cba4a28f5">
+
 
 ## Integrantes
 
