@@ -10,7 +10,7 @@ Bem-vindo à wiki da aplicação mobile de Yoshitaka Amano!
 
 **Cursando:** ETEC Professor Basilides de Godoy - Ensino Médio com Habilitação Profissional Técnico em Programação de Jogos Digitais. 3ºA/2024
 
-## Descrição do projeto
+## Objetivo 
 
 
-## Wiki
+## Funcionalidade
