@@ -7,12 +7,52 @@ Com origem em Shizuoka, sua arte gira em torno da gravura e xilogravura, impress
 Ele não trabalhou exclusivamente com ilustrações, mas também com pintura, filme, cerâmica e também contribuía para a padronagem/estampas de quimonos e figurinos teatrais. No decorrer de sua trajetória, ele se inspirou em muitos artistas europeus, criando seu próprio estilo e por esse motivo recebeu muitos prêmios, como o Oscar da Literatura fantástica de trabalhos de ficção e fantasia.
 O Yoshitaka começou seu trabalho na produtora de desenhos animados japoneses Tatsunoko Productions em 1967 e após um período ele pediu demissão, se tornando freelancer e deixou de ilustrar animes para ilustrar romances, incluindo a série heróica de fantasia Western, Guin Saga e Vampire Hunter D, e design de personagens.
 
-
 ## Participações em Empresas 
-
 
 Sobre sua atuação no mercado, em primeiro plano, Yoshitaka trabalhou na Tatsunoko Productions produzindo animes, mas nos anos 80 ele pediu demissão e passou a trabalhar como freelancer produzindo os conteúdos já citados e em 1987 ele iniciou seus trabalhos na Square, sendo o principal artista da saga de jogos Final Fantasy, projetando personagens, inimigos, monstros, personagens de invocações, elementos artísticos para interface, logos e outros, desde o primeiro até o sexto jogo da franquia. Quando Final Fantasy passou a ser 3D, foi designado outro artista para ser o designer de personagens, no entanto, Yoshitaka continuou colaborando com as ilustrações, fazendo designs conceituais e os logotipos dos jogos posteriores, e assim ele voltou ao seu papel como designer de personagens principais ao Final Fantasy IX. Ainda na Square, ele fez design de personagens para Kartia e Front Mission, garantindo que cada jogo tivesse uma estética única, mas ao mesmo tempo que fosse reconhecível por seu traço.
 Na década de 90, Yoshitaka teve reconhecimento internacional e fundou seu próprio estúdio de animação chamado Devaloka fazendo parcerias com as duas maiores editoras de super-heróis americanos, sendo: a DC Comics com The Sandman: The Dream Hunters e a Marvel com Elektra e Wolverine: The Redeemer.
 
 ## Trabalhos Significativos 
 
+- **Final Fantasy (1987)** — Designer de personagem, designer de logo principal e designer gráfico.
+- **Final Fantasy II (1988)** — Designer de personagem, designer de logo principal e designer gráfico.
+- **First Queen (1988)** — Ilustrador da capa de comercialização.
+- **Duel (1989)** — Ilustrador da capa de comercialização.
+- **Duel98 (1989)** — Ilustrador da capa de comercialização.
+- **Final Fantasy III (1990)** — Designer de personagem e designer de logo principal.
+- **First Queen 2 (1990)** — Ilustrador da capa de comercialização.
+- **Final Fantasy IV (1991)** — Designer de personagem, designer de logo principal e designer de imagem.
+- **Final Fantasy V (1992)** — Designer de personagem, designer de logo principal e designer de imagem.
+- **Kawanakajima Ibunroku (1992)** — Ilustrador da capa de comercialização.
+- **First Queen 3 (1993)** — Ilustrador da capa de comercialização.
+- **Final Fantasy VI (1994)** — Designer de personagem, designer de logo principal e designer de imagem.
+- **Front Mission (1995)** — Designer de personagem.
+- **Maten Densetsu (1995)** — Designer de personagem.
+- **Front Mission: Gun Hazard (1996)** — Designer de personagem.
+- **Final Fantasy VII (1997)** — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
+- **Kartia: The Word of Fate (1998)** — Designer de arte.
+- **Final Fantasy VIII (1999)** — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
+- **Final Fantasy IX (2000)** — Designer de personagem e ilustração de personagens.
+- **El Dorado Gate (2000–2001)** — Diretor criativo e design adicional.
+- **Final Fantasy X (2001)** — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
+- **Final Fantasy X-2 (2003)** —  Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Final Fantasy XI (2002)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Final Fantasy XII (2006)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Lord of Vermilion (2008)** — Ilustrador de cartas.
+- **Dissidia Final Fantasy (2008)** — Designer de logo principal e designer de imagem.
+- **Lord of Vermilion II (2009)** — Ilustrador de cartas.
+- **Final Fantasy XIII (2010)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Final Fantasy XIV (2010)** — Designer de logo principal.
+- **Lord of Arcana (2010)** — Designer de monstros.
+- **Dissidia 012 Final Fantasy** (2011) — Designer de logo principal e designer de imagem.
+- **Final Fantasy Type-0 (2011)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Final Fantasy XIII-2 (2011)** — Designer de logo principal.
+- **Fantasy Life (2012)** — Designer de imagem.
+- **Fairy Fencer F (2013)** — Designer de arte.
+- **Child of Light (2014)** — Designer de imagem.
+- **Terra Battle (2014)** — Designer de personagens.
+- **Final Fantasy XV (2016)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Mobius Final Fantasy (2016)** — Designer de logo principal.
+- **Final Fantasy: Brave Exvius (2016)** — Ilustrador da arte promocional e designer de logo principal.
+- **Arc of Alchemist (2019)** — Designer de imagem.
+- **Shinjuku Nexus (forthcoming)** — Ilustrador.
