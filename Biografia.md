@@ -12,7 +12,7 @@ O Yoshitaka começou seu trabalho na produtora de desenhos animados japoneses Ta
 Sobre sua atuação no mercado, em primeiro plano, Yoshitaka trabalhou na Tatsunoko Productions produzindo animes, mas nos anos 80 ele pediu demissão e passou a trabalhar como freelancer produzindo os conteúdos já citados e em 1987 ele iniciou seus trabalhos na Square, sendo o principal artista da saga de jogos Final Fantasy, projetando personagens, inimigos, monstros, personagens de invocações, elementos artísticos para interface, logos e outros, desde o primeiro até o sexto jogo da franquia. Quando Final Fantasy passou a ser 3D, foi designado outro artista para ser o designer de personagens, no entanto, Yoshitaka continuou colaborando com as ilustrações, fazendo designs conceituais e os logotipos dos jogos posteriores, e assim ele voltou ao seu papel como designer de personagens principais ao Final Fantasy IX. Ainda na Square, ele fez design de personagens para Kartia e Front Mission, garantindo que cada jogo tivesse uma estética única, mas ao mesmo tempo que fosse reconhecível por seu traço.
 Na década de 90, Yoshitaka teve reconhecimento internacional e fundou seu próprio estúdio de animação chamado Devaloka fazendo parcerias com as duas maiores editoras de super-heróis americanos, sendo: a DC Comics com The Sandman: The Dream Hunters e a Marvel com Elektra e Wolverine: The Redeemer.
 
-## Trabalhos Significativos 
+## Trabalhos Significativos e Funções Exercidas
 
 - **Final Fantasy (1987)** — Designer de personagem, designer de logo principal e designer gráfico.
 - **Final Fantasy II (1988)** — Designer de personagem, designer de logo principal e designer gráfico.
