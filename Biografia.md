@@ -56,3 +56,10 @@ Na década de 90, Yoshitaka teve reconhecimento internacional e fundou seu próp
 - **Final Fantasy: Brave Exvius (2016)** — Ilustrador da arte promocional e designer de logo principal.
 - **Arc of Alchemist (2019)** — Designer de imagem.
 - **Shinjuku Nexus (forthcoming)** — Ilustrador.
+
+## Referências
+AMANO, Yoshitaka. Biography. c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
+
+ROCHA, Everton. YOSHITAKA AMANO | A arte elegante e sombria da leveza. 09 de out. de 2019. Disponível em: <a href="https://medium.com/@destrutor/yoshitaka-amano-%C3%A9-um-ilustrador-japon%C3%AAs-que-ganhou-fama-por-ser-o-character-design-de-uma-s%C3%A9rie-de-3301b0124118"> YOSHITAKA AMANO | A arte elegante e sombria da leveza </a>. Acesso em: 09 de out. de 2024.
+
+Wiki Fandom. Yoshitaka Amano. [s.d.]. Disponível em: <a href="https://finalfantasy.fandom.com/pt-br/wiki/Yoshitaka_Amano"> Yoshitaka Amano </a>. Acesso em: 09 de out. de 2024.
