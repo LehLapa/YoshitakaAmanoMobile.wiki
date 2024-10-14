@@ -64,3 +64,5 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 - ROCHA, Everton. YOSHITAKA AMANO | A arte elegante e sombria da leveza. 09 de out. de 2019. Disponível em: <a href="https://medium.com/@destrutor/yoshitaka-amano-%C3%A9-um-ilustrador-japon%C3%AAs-que-ganhou-fama-por-ser-o-character-design-de-uma-s%C3%A9rie-de-3301b0124118"> YOSHITAKA AMANO | A arte elegante e sombria da leveza </a>. Acesso em: 09 de out. de 2024.
 
 - Wiki Fandom. Yoshitaka Amano. [s.d.]. Disponível em: <a href="https://finalfantasy.fandom.com/pt-br/wiki/Yoshitaka_Amano"> Yoshitaka Amano </a>. Acesso em: 09 de out. de 2024.
+
+- Yoshitaka Amano. 26 de set. de 2024. Disponível em: <a href="https://www.mobygames.com/person/33345/yoshitaka-amano/"> Yoshitaka Amano </a>. Acesso em: 14 de out. de 2024.
