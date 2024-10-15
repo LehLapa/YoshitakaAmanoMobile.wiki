@@ -121,4 +121,4 @@ A série de jogos é muito diversificada, sua narrativa quase sempre girando em 
 
 - Yoshitaka Amano. Moby Games, 26 de set. de 2024. Disponível em: <a href="https://www.mobygames.com/person/33345/yoshitaka-amano/"> Yoshitaka Amano </a>. Acesso em: 14 de out. de 2024.
 
-- 
+- Uma introdução a Final Fantasy. PlayStation, c2024. Disponível em: <a href="https://www.playstation.com/pt-br/final-fantasy/"> O guia PlayStation para Final Fantasy </a>. Acesso em: 15 de out. de 2024.
