@@ -104,11 +104,21 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 ## Outros (Próximo lançamento)
 - **Shinjuku Nexus (forthcoming)** — Ilustrador.
 
+## Sobre Seus Trabalhos Significativos
+
+### Final Fantasy
+
+Final Fantasy é uma franquia de jogos de RPG criada pela Square Enix e conhecida mundialmente, sendo uma das principais sagas do gênero. Lançado em 1987 no Japão, Final Fantasy possui um total de 16 títulos em sua linha principal (em 2023), sem contar com os seus remakes e diversos spin-offs, e tem portabilidade para diversos consoles, como PlayStation, computadores, WonderSwan Color e Nintendo.
+
+A série de jogos é muito diversificada, sua narrativa quase sempre girando em torno de derrotar um inimigo poderoso que quer dominar o mundo, mas não se prende a uma história, cada jogo conta tem seu jeito único de ambientar o jogador no seu universo único com seus próprios protagonistas, sendo praticamente independentes uns dos outros. Além de easter eggs e referências, poucos elementos se repetem, até mesmo os combates podem ser uma surpresa, com mecânicas novas ou até mesmo um estilo de combate diferente, em alguns títulos tendo batalhas em turno e outros em tempo ativo.
+
 # Referências
-- AMANO, Yoshitaka. Biography. c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
+- AMANO, Yoshitaka. Biography. Yoshitaka Amano, c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
 
-- ROCHA, Everton. YOSHITAKA AMANO | A arte elegante e sombria da leveza. 09 de out. de 2019. Disponível em: <a href="https://medium.com/@destrutor/yoshitaka-amano-%C3%A9-um-ilustrador-japon%C3%AAs-que-ganhou-fama-por-ser-o-character-design-de-uma-s%C3%A9rie-de-3301b0124118"> YOSHITAKA AMANO | A arte elegante e sombria da leveza </a>. Acesso em: 09 de out. de 2024.
+- ROCHA, Everton. YOSHITAKA AMANO | A arte elegante e sombria da leveza. Medium, 09 de out. de 2019. Disponível em: <a href="https://medium.com/@destrutor/yoshitaka-amano-%C3%A9-um-ilustrador-japon%C3%AAs-que-ganhou-fama-por-ser-o-character-design-de-uma-s%C3%A9rie-de-3301b0124118"> YOSHITAKA AMANO | A arte elegante e sombria da leveza </a>. Acesso em: 09 de out. de 2024.
 
-- Wiki Fandom. Yoshitaka Amano. [s.d.]. Disponível em: <a href="https://finalfantasy.fandom.com/pt-br/wiki/Yoshitaka_Amano"> Yoshitaka Amano </a>. Acesso em: 09 de out. de 2024.
+- Yoshitaka Amano. Final Fantasy Wiki Fandom, [s.d.]. Disponível em: <a href="https://finalfantasy.fandom.com/pt-br/wiki/Yoshitaka_Amano"> Yoshitaka Amano </a>. Acesso em: 09 de out. de 2024.
 
-- Yoshitaka Amano. 26 de set. de 2024. Disponível em: <a href="https://www.mobygames.com/person/33345/yoshitaka-amano/"> Yoshitaka Amano </a>. Acesso em: 14 de out. de 2024.
+- Yoshitaka Amano. Moby Games, 26 de set. de 2024. Disponível em: <a href="https://www.mobygames.com/person/33345/yoshitaka-amano/"> Yoshitaka Amano </a>. Acesso em: 14 de out. de 2024.
+
+- 
