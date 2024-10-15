@@ -15,48 +15,94 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 
 ## Trabalhos Significativos e Funções Exercidas
 
-- **Final Fantasy (1987)** — Designer de personagem, designer de logo principal e designer gráfico.
-- **Final Fantasy II (1988)** — Designer de personagem, designer de logo principal e designer gráfico.
-- **First Queen (1988)** — Ilustrador da capa de comercialização.
-- **Duel (1989)** — Ilustrador da capa de comercialização.
-- **Duel98 (1989)** — Ilustrador da capa de comercialização.
-- **Final Fantasy III (1990)** — Designer de personagem e designer de logo principal.
-- **First Queen 2 (1990)** — Ilustrador da capa de comercialização.
-- **Final Fantasy IV (1991)** — Designer de personagem, designer de logo principal e designer de imagem.
-- **Final Fantasy V (1992)** — Designer de personagem, designer de logo principal e designer de imagem.
-- **Kawanakajima Ibunroku (1992)** — Ilustrador da capa de comercialização.
-- **First Queen 3 (1993)** — Ilustrador da capa de comercialização.
-- **Final Fantasy VI (1994)** — Designer de personagem, designer de logo principal e designer de imagem.
-- **Front Mission (1995)** — Designer de personagem.
-- **Maten Densetsu (1995)** — Designer de personagem.
-- **Front Mission: Gun Hazard (1996)** — Designer de personagem.
-- **Final Fantasy VII (1997)** — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
-- **Kartia: The Word of Fate (1998)** — Designer de arte.
-- **Final Fantasy VIII (1999)** — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
-- **Final Fantasy IX (2000)** — Designer de personagem e ilustração de personagens.
-- **El Dorado Gate (2000–2001)** — Diretor criativo e design adicional.
-- **Final Fantasy X (2001)** — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
-- **Final Fantasy X-2 (2003)** —  Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Final Fantasy XI (2002)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Final Fantasy XII (2006)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Lord of Vermilion (2008)** — Ilustrador de cartas.
-- **Dissidia Final Fantasy (2008)** — Designer de logo principal e designer de imagem.
-- **Lord of Vermilion II (2009)** — Ilustrador de cartas.
-- **Final Fantasy XIII (2010)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Final Fantasy XIV (2010)** — Designer de logo principal.
-- **Lord of Arcana (2010)** — Designer de monstros.
-- **Dissidia 012 Final Fantasy** (2011) — Designer de logo principal e designer de imagem.
-- **Final Fantasy Type-0 (2011)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Final Fantasy XIII-2 (2011)** — Designer de logo principal.
-- **Fantasy Life (2012)** — Designer de imagem.
-- **Fairy Fencer F (2013)** — Designer de arte.
-- **Child of Light (2014)** — Designer de imagem.
-- **Terra Battle (2014)** — Designer de personagens.
-- **Final Fantasy XV (2016)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Mobius Final Fantasy (2016)** — Designer de logo principal.
-- **Final Fantasy: Brave Exvius (2016)** — Ilustrador da arte promocional e designer de logo principal.
-- **Arc of Alchemist (2019)** — Designer de imagem.
-- **Shinjuku Nexus (forthcoming)** — Ilustrador.
+## Square Enix
+
+### Franquia Final Fantasy
+
+- Final Fantasy (1987) — Designer de personagem, designer de logo principal e designer gráfico.
+- Final Fantasy II (1988) — Designer de personagem, designer de logo principal e designer gráfico.
+- Final Fantasy III (1990) — Designer de personagem e designer de logo principal.
+- Final Fantasy IV (1991) — Designer de personagem, designer de logo principal e designer de imagem.
+- Final Fantasy V (1992) — Designer de personagem, designer de logo principal e designer de imagem.
+- Final Fantasy VI (1994) — Designer de personagem, designer de logo principal e designer de imagem.
+- Final Fantasy VII (1997) — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
+- Final Fantasy VIII (1999) — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
+- Final Fantasy IX (2000) — Designer de personagem e ilustração de personagens.
+- Final Fantasy X (2001) — Ilustrador da arte promocional, designer de logo principal, designer de imagem e ilustrador de arte de personagens.
+- Final Fantasy X-2 (2003) — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- Final Fantasy XI (2002) — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- Final Fantasy XII (2006) — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- Final Fantasy XIII (2010) — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+
+#### Saga Final Fantasy XIII
+
+- Final Fantasy XIII-2 (2011) — Designer de logo principal.
+
+### Outros Títulos da Franquia Final Fantasy
+
+- Final Fantasy Type-0 (2011) — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- Final Fantasy XIV (2010) — Designer de logo principal.
+- Final Fantasy XV (2016) — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- Dissidia Final Fantasy (2008) — Designer de logo principal e designer de imagem.
+- Dissidia 012 Final Fantasy (2011) — Designer de logo principal e designer de imagem.
+- Mobius Final Fantasy (2016) — Designer de logo principal.
+- Final Fantasy: Brave Exvius (2016) — Ilustrador da arte promocional e designer de logo principal.
+
+### Franquia Front Mission
+
+- Front Mission (1995) — Designer de personagem.
+- Front Mission: Gun Hazard (1996) — Designer de personagem.
+
+### Franquia Lord of Vermilion
+- Lord of Vermilion (2008) — Ilustrador de cartas.
+- Lord of Vermilion II (2009) — Ilustrador de cartas.
+
+### Jogo Solo
+- Lord of Arcana (2010) — Designer de monstros.
+
+## Kure Software Koubou
+### Franquia First Queen
+- First Queen (1988) — Ilustrador da capa de comercialização.
+- First Queen 2 (1990) — Ilustrador da capa de comercialização.
+- First Queen 3 (1993) — Ilustrador da capa de comercialização.
+
+## Atlus
+### Jogo Solo
+- Kartia: The Word of Fate (1998) — Designer de arte.
+
+## ASCII Corporation
+### Jogo Solo
+- Maten Densetsu (1995) — Designer de personagem.
+
+## Capcom
+### Jogo Solo
+- El Dorado Gate (2000–2001) — Diretor criativo e design adicional.
+
+## Level-5
+### Jogo Solo
+- Fantasy Life (2012) — Designer de imagem.
+
+## Compile Heart
+### Jogos Solos
+- Fairy Fencer F (2013) — Designer de arte.
+- Arc of Alchemist (2019) — Designer de imagem.
+
+## Mistwalker
+### Jogo Solo
+- Terra Battle (2014) — Designer de personagens.
+
+## Ubisoft
+### Jogo Solo
+- Child of Light (2014) — Designer de imagem.
+
+## Outros Desenvolvedores (empresa não especificada)
+### Jogos Solos
+- Duel (1989) — Ilustrador da capa de comercialização.
+- Duel98 (1989) — Ilustrador da capa de comercialização.
+- Kawanakajima Ibunroku (1992) — Ilustrador da capa de comercialização.
+
+## Outros (Próximo lançamento)
+- Shinjuku Nexus (forthcoming) — Ilustrador.
 
 ## Referências
 - AMANO, Yoshitaka. Biography. c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
