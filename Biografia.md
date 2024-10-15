@@ -104,7 +104,7 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 ## Outros (Próximo lançamento)
 - Shinjuku Nexus (forthcoming) — Ilustrador.
 
-## Referências
+# Referências
 - AMANO, Yoshitaka. Biography. c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
 
 - ROCHA, Everton. YOSHITAKA AMANO | A arte elegante e sombria da leveza. 09 de out. de 2019. Disponível em: <a href="https://medium.com/@destrutor/yoshitaka-amano-%C3%A9-um-ilustrador-japon%C3%AAs-que-ganhou-fama-por-ser-o-character-design-de-uma-s%C3%A9rie-de-3301b0124118"> YOSHITAKA AMANO | A arte elegante e sombria da leveza </a>. Acesso em: 09 de out. de 2024.
