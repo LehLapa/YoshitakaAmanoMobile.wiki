@@ -108,21 +108,32 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 
 ### Final Fantasy
 
-Final Fantasy é uma franquia de jogos de RPG criada pela Square Enix e conhecida mundialmente, sendo uma das principais sagas do gênero. Lançado em 1987 no Japão, Final Fantasy possui um total de 16 títulos em sua linha principal (em 2023), sem contar com os seus remakes e diversos spin-offs, e tem portabilidade para diversos consoles, como PlayStation, computadores, WonderSwan Color e Nintendo.
+"Final Fantasy" é uma franquia de jogos de RPG criada pela Square Enix e conhecida mundialmente, sendo uma das principais sagas do gênero. Lançado em 1987 no Japão, Final Fantasy possui um total de 16 títulos em sua linha principal (em 2023), sem contar com os seus remakes e diversos spin-offs, e tem portabilidade para diversos consoles, como PlayStation, computadores, WonderSwan Color e Nintendo.
 
 A série de jogos é muito diversificada, sua narrativa quase sempre girando em torno de derrotar um inimigo poderoso que quer dominar o mundo, mas não se prende a uma história, cada jogo conta tem seu jeito único de ambientar o jogador no seu universo único com seus próprios protagonistas, sendo praticamente independentes uns dos outros. Além de easter eggs e referências, poucos elementos se repetem, até mesmo os combates podem ser uma surpresa, com mecânicas novas ou até mesmo um estilo de combate diferente, em alguns títulos tendo batalhas em turno e outros em tempo ativo.
 
 ### First Queen 
 
-First Queen é um jogo digital de RPG desenvolvido e distribuído pela Kure Software Koubou, a qual o jogador controla o "guardião", que delega batalhas para seus subordinados. Eles iram atacar e se defender seguindo as ordens do player, mas suas ações são sempre baseadas em suas respectivas personalidades.
+"First Queen" é um jogo digital de RPG desenvolvido e distribuído pela Kure Software Koubou, a qual o jogador controla o "guardião", que delega batalhas para seus subordinados. Eles iram atacar e se defender seguindo as ordens do player, mas suas ações são sempre baseadas em suas respectivas personalidades.
 
 Sua característica de combate se resume ao tempo ativo, onde o jogador deverá pensar com agilidade para derrotar seus inimigos e desviar de seus ataques. Desse modo, como um jogo de simulação, existem vários grupos de adversários espalhados pelo mundo e com o tempo eles irão se juntar para atacar o castelo, assim o player precisará elaborar estratégias para que não o dominem. 
 
 ### El Dorado Gate
 
-El Dorado Gate é um jogo RPG exclusivo do Japão desenvolvido e publicado pela Capcom para o Dreamcast da Sega, ele foi consiste em 7 volumes que foram lançados bimestralmente de 2000 a 2001. O jogo se resume na exploração tradicional, batalhas por turno, conquista de armas, esses aspectos dependem primordialmente de magias, equipamentos e armas elementais.
+"El Dorado Gate" é um jogo RPG exclusivo do Japão desenvolvido e publicado pela Capcom para o Dreamcast da Sega, ele foi consiste em 7 volumes que foram lançados bimestralmente de 2000 a 2001. O jogo se resume na exploração tradicional, batalhas por turno, conquista de armas, esses aspectos dependem primordialmente de magias, equipamentos e armas elementais.
 
 Sua história principal aborda a vida de doze pessoas que posteriormente perceberão sua participação numa história muito antiga, a qual se trata de uma briga entre o deus Dios e o rei dos demônios Razin, resultando na derrota de Razin, que foi selado no submundo e assim, ele decidiu dividir o próprio corpo em doze partes sabendo que em algum momento aqueles membros reencarnariam como pessoas e uma vez que se unissem, o rei dos demônios seria revivido.
+
+### Child Of Light 
+
+"Child of Light" é um RPG criado pela Ubisoft Montreal, inspirado em contos de fadas, com uma narrativa contada em versos e rimas. O jogo se passa em Lemuria, um mundo mágico e encantador, repleto de criaturas excêntricas como espíritos da floresta, ratos falantes e bruxas malvadas. A protagonista, Aurora, é uma jovem princesa de coração puro que tem a missão de recuperar o sol, a lua e as estrelas, roubados pela Rainha Negra. Conforme Aurora explora esse vasto mundo, ela descobre locais icônicos e enfrenta inimigos poderosos em masmorras.
+
+Durante a jornada, Aurora e seus companheiros, incluindo o vaga-lume Igniculus, enfrentam inimigos em batalhas usando um sistema de combate em tempo ativo. Com a ajuda dos diferentes membros do seu grupo, cada um com suas próprias habilidades e árvores de evolução, o jogador pode criar estratégias para derrotar os inimigos. Além disso, o jogo oferece a opção de jogar cooperativamente, onde um amigo pode controlar Igniculus, permitindo que a aventura seja compartilhada.
+
+
+
+
+
 
 # Referências
 - AMANO, Yoshitaka. Biography. Yoshitaka Amano, c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
