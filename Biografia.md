@@ -175,12 +175,19 @@ Com uma narrativa e um elenco de personagens criados por artistas renomados, Ter
 
 - El Dorado Gate. Capcom Wiki Fandom, [s.d.]. Disponível em: <a href="https://capcom.fandom.com/wiki/El_Dorado_Gate"> El Dorado Gate </a>. Acesso em: 16 de out. de 2024.
 
-- El Dorado Gate Volume 1. Moby Games, 15 de out. de 2024. Disponível em: <a href="https://www.mobygames.com/game/15420/eldorado-gate-volume-1/"> El Dorado Gate Volume 1 </a>. Acesso em: 16 de out. de 2024.
+- El Dorado Gate Volume 1. Moby Games, 03 de nov. de 2004. Disponível em: <a href="https://www.mobygames.com/game/15420/eldorado-gate-volume-1/"> El Dorado Gate Volume 1 </a>. Acesso em: 16 de out. de 2024.
 
 - Ubisoft. Child of Light. Steam, 30 de abr. de 2014. Disponível em: <a href="https://store.steampowered.com/app/256290/Child_of_Light/"> Child of Light </a>. Acesso em: 16 de out. de 2024.
 
 - Child of Light. Ubisoft, c2014. Disponível em: <a href="https://www.ubisoft.com/en-gb/game/child-of-light"> Child of Light </a>. Acesso em: 16 de out. de 2024.
 
+- Fantasy Life. Fantasy Life Wiki Fandom, [s.d.]. Disponível em: <a href="https://fantasy-life.fandom.com/wiki/Fantasy_Life"> Fantasy Life </a>. Acesso em: 16 de out. de 2024.
+
+- EXOTHERMIC PLAYS GAMES. Fantasy Life (2012) is my 240th favorite video game of all time!. YouTube,  6 de mai. de 2024. Disponível em: <a href="https://www.youtube.com/watch?v=JgQdxmWbT_E"> Fantasy Life (2012) is my 240th favorite video game of all time! </a>. Acesso em: 16 de out. de 2024.
+
+- Conheça Terra Battle, jogo de Sakaguchi para smartphones. GameBlast, 05 de jul. de 2014. Disponível em: <a href="https://www.gameblast.com.br/2014/07/terra-battle-sakaguchi-smartphone.html"> Conheça Terra Battle, jogo de Sakaguchi para smartphones </a>. Acesso em: 16 de out. de 2024.
+
+- MISTWALKER. TERRA BATTLE New Elements (As of Dec-10, 2014). YouTube, 10 de dez. de 2014. Diponível em: <a href'https://www.youtube.com/watch?v=FJrpoaUuFkY"> </a>. Acesso em: 16 de out. de 2024.
 
 - Sandman Apresenta: Os Caçadores de Sonhos, de Neil Gaiman e Yoshitaka Amano. Comic House, c2003-2024. Disponível em: <a href="https://www.comichouse.com.br/produtos/sandman-apresenta-os-cacadores-de-sonhos-de-neil-gaiman-e-yoshitaka-amano/"> Sandman Apresenta: Os Caçadores de Sonhos, de Neil Gaiman e Yoshitaka Amano </a>. Acesso em: 16 de out. de 2024.
 
