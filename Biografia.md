@@ -112,6 +112,13 @@ Final Fantasy é uma franquia de jogos de RPG criada pela Square Enix e conhecid
 
 A série de jogos é muito diversificada, sua narrativa quase sempre girando em torno de derrotar um inimigo poderoso que quer dominar o mundo, mas não se prende a uma história, cada jogo conta tem seu jeito único de ambientar o jogador no seu universo único com seus próprios protagonistas, sendo praticamente independentes uns dos outros. Além de easter eggs e referências, poucos elementos se repetem, até mesmo os combates podem ser uma surpresa, com mecânicas novas ou até mesmo um estilo de combate diferente, em alguns títulos tendo batalhas em turno e outros em tempo ativo.
 
+### First Queen 
+
+First Queen é um jogo digital de RPG desenvolvido e distribuído pela Kure Software Koubou, a qual o jogador controla o "guardião", que delega batalhas para seus subordinados. Eles iram atacar e se defender seguindo as ordens do player, mas suas ações são sempre baseadas em suas respectivas personalidades.
+
+Sua característica de combate se resume ao tempo ativo, onde o jogador deverá pensar com agilidade para derrotar seus inimigos e desviar de seus ataques. Desse modo, como um jogo de simulação, existem vários grupos de adversários espalhados pelo mundo e com o tempo eles irão se juntar para atacar o castelo, assim o player precisará elaborar estratégias para que não o dominem. 
+
+
 # Referências
 - AMANO, Yoshitaka. Biography. Yoshitaka Amano, c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
 
