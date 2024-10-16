@@ -140,3 +140,7 @@ Sua história principal aborda a vida de doze pessoas que posteriormente percebe
 - El Dorado Gate. Capcom Wiki Fandom, [s.d.]. Disponível em: <a href="https://capcom.fandom.com/wiki/El_Dorado_Gate"> El Dorado Gate </a>. Acesso em: 16 de out. de 2024.
 
 - El Dorado Gate Volume 1. Moby Games, 15 de out. de 2024. Disponível em: <a href="https://www.mobygames.com/game/15420/eldorado-gate-volume-1/"> El Dorado Gate Volume 1 </a>. Acesso em: 16 de out. de 2024.
+
+- Ubisoft. Child of Light. Steam, 30 de abr. de 2014. Disponível em: <a href="https://store.steampowered.com/app/256290/Child_of_Light/"> Child of Light </a>. Acesso em: 16 de out. de 2024.
+
+- Child of Light. Ubisoft, c2014. Disponível em: <a href="https://www.ubisoft.com/en-gb/game/child-of-light"> Child of Light </a>. Acesso em: 16 de out. de 2024.
