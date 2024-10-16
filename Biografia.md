@@ -180,3 +180,14 @@ Com uma narrativa e um elenco de personagens criados por artistas renomados, Ter
 - Ubisoft. Child of Light. Steam, 30 de abr. de 2014. Disponível em: <a href="https://store.steampowered.com/app/256290/Child_of_Light/"> Child of Light </a>. Acesso em: 16 de out. de 2024.
 
 - Child of Light. Ubisoft, c2014. Disponível em: <a href="https://www.ubisoft.com/en-gb/game/child-of-light"> Child of Light </a>. Acesso em: 16 de out. de 2024.
+
+
+- Sandman Apresenta: Os Caçadores de Sonhos, de Neil Gaiman e Yoshitaka Amano. Comic House, c2003-2024. Disponível em: <a href="https://www.comichouse.com.br/produtos/sandman-apresenta-os-cacadores-de-sonhos-de-neil-gaiman-e-yoshitaka-amano/"> Sandman Apresenta: Os Caçadores de Sonhos, de Neil Gaiman e Yoshitaka Amano </a>. Acesso em: 16 de out. de 2024.
+
+- AVILA, Gabriel. De João Pestana a astros do rock: as inspirações para a criação de Sandman. Jovem Nerd, 05 de ago. de 2022. Disponível em: <a href="https://jovemnerd.com.br/noticias/series-e-tv/sandman-inspiracoes-sonho-neil-gaiman"> De João Pestana a astros do rock: as inspirações para a criação de Sandman </a>. Acesso em: 16 de out. de 2024.
+
+- COSTA, Francisco. Do universo Sandman, Os Caçadores de Sonhos é bela história de amor do mestre Neil Gaiman. Jornal Opção, 07 de jul. de 2019. <a href="https://www.jornalopcao.com.br/opcao-cultural/do-universo-sandman-os-cacadores-de-sonhos-e-bela-historia-de-amor-do-mestre-neil-gaiman-194373/"> Do universo Sandman, Os Caçadores de Sonhos é bela história de amor do mestre Neil Gaiman </a>. Acesso em: 16 de out. de 2024.
+
+- SUGAI, Emily. O Sonho da Raposa. Emily Sugai, 2012. Disponível em: <a href="https://emiliesugai.com.br/portfolio-item/o-sonho-da-raposa/"> O Sonho da Raposa </a>. Acesso em: 16 de out. de 2024.
+
+- Morfeu: deus do sono e dos sonhos. Significados, c2011-2024. Disponível em: <a href="https://www.significados.com.br/morfeu/"> Morfeu: deus do sono e dos sonhos </a>. Acesso em: 16 de out. de 2024.
