@@ -130,9 +130,17 @@ Sua história principal aborda a vida de doze pessoas que posteriormente percebe
 
 Durante a jornada, Aurora e seus companheiros, incluindo o vaga-lume Igniculus, enfrentam inimigos em batalhas usando um sistema de combate em tempo ativo. Com a ajuda dos diferentes membros do seu grupo, cada um com suas próprias habilidades e árvores de evolução, o jogador pode criar estratégias para derrotar os inimigos. Além disso, o jogo oferece a opção de jogar cooperativamente, onde um amigo pode controlar Igniculus, permitindo que a aventura seja compartilhada.
 
+### Fantasy Life
+
+"Fantasy Life" é um RPG de ação desenvolvido pela Level-5 para o Nintendo 3DS, onde os jogadores podem escolher entre várias profissões, conhecidas como "vidas", como mago, pescador, cozinheiro, ferreiro, entre outras. Cada profissão oferece um estilo de jogo único, permitindo que os jogadores explorem o mundo, enfrentem monstros, coletem recursos e realizem missões específicas de acordo com a profissão escolhida. O jogo combina elementos de RPG com simulação de vida, dando uma liberdade rara para o jogador experimentar diferentes estilos de jogo dentro de um mesmo mundo.
+
+Além da jogabilidade diversificada, Fantasy Life também permite uma progressão contínua entre as profissões, já que os jogadores podem trocar de "vida" a qualquer momento sem perder o progresso anterior. Isso incentiva a exploração de todas as profissões, mantendo o jogo dinâmico e sempre interessante. Com gráficos coloridos e um estilo artístico encantador, o jogo foi muito bem recebido por sua acessibilidade e variedade, se tornando um favorito entre os fãs de RPGs no Nintendo 3DS.
 
 
+### Terra Battle
+"Terra Battle", criado pelo designer Hironobu Sakaguchi, é um RPG estratégico para dispositivos móveis que combina mecânicas de quebra-cabeça com combates táticos. O jogador organiza equipes de personagens com habilidades únicas e os posiciona em um tabuleiro, onde precisa planejar os movimentos cuidadosamente para derrotar inimigos. O jogo apresenta um sistema de combate baseado em arrastar personagens pelo tabuleiro, onde o posicionamento correto permite realizar ataques poderosos em cadeia.
 
+Com uma narrativa e um elenco de personagens criados por artistas renomados, Terra Battle se destaca não apenas pela jogabilidade estratégica, mas também pelos visuais detalhados e trilha sonora, composta por Nobuo Uematsu, outro artista conhecido da série Final Fantasy. A profundidade do jogo vem da combinação de diferentes personagens e habilidades, permitindo aos jogadores criarem equipes únicas e desenvolverem suas próprias estratégias. Com atualizações constantes e novos conteúdos, Terra Battle conquistou uma base sólida de jogadores e foi amplamente elogiado por sua inovação no gênero de RPGs móveis.
 
 
 # Referências
