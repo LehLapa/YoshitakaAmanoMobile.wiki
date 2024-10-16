@@ -66,6 +66,11 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 - **First Queen 2 (1990)** — Ilustrador da capa de comercialização.
 - **First Queen 3 (1993)** — Ilustrador da capa de comercialização.
 
+### Jogos Solos
+- **Duel (1989)** — Ilustrador da capa de comercialização.
+- **Duel98 (1989)** — Ilustrador da capa de comercialização.
+- **Kawanakajima Ibunroku (1992)** — Ilustrador da capa de comercialização.
+
 ## Atlus
 ### Jogo Solo
 - **Kartia: The Word of Fate (1998)** — Designer de arte.
@@ -95,11 +100,6 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 ### Jogo Solo
 - **Child of Light (2014)** — Designer de imagem.
 
-## Outros Desenvolvedores (empresa não especificada)
-### Jogos Solos
-- **Duel (1989)** — Ilustrador da capa de comercialização.
-- **Duel98 (1989)** — Ilustrador da capa de comercialização.
-- **Kawanakajima Ibunroku (1992)** — Ilustrador da capa de comercialização.
 
 ## Outros (Próximo lançamento)
 - **Shinjuku Nexus (forthcoming)** — Ilustrador.
