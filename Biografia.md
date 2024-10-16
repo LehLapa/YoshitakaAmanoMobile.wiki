@@ -33,6 +33,8 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 - **Final Fantasy XI (2002)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
 - **Final Fantasy XII (2006)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
 - **Final Fantasy XIII (2010)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
+- **Final Fantasy XIV (2010)** — Designer de logo principal.
+- **Final Fantasy XV (2016)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
 
 #### Saga Final Fantasy XIII
 
@@ -41,8 +43,6 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 ### Outros Títulos da Franquia Final Fantasy
 
 - **Final Fantasy Type-0 (2011)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
-- **Final Fantasy XIV (2010)** — Designer de logo principal.
-- **Final Fantasy XV (2016)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
 - **Dissidia Final Fantasy (2008)** — Designer de logo principal e designer de imagem.
 - **Dissidia 012 Final Fantasy (2011)** — Designer de logo principal e designer de imagem.
 - **Mobius Final Fantasy (2016)** — Designer de logo principal.
