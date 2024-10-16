@@ -108,11 +108,16 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 
 ### Final Fantasy
 
+##
+
 "Final Fantasy" é uma franquia de jogos de RPG criada pela Square Enix e conhecida mundialmente, sendo uma das principais sagas do gênero. Lançado em 1987 no Japão, Final Fantasy possui um total de 16 títulos em sua linha principal (em 2023), sem contar com os seus remakes e diversos spin-offs, e tem portabilidade para diversos consoles, como PlayStation, computadores, WonderSwan Color e Nintendo.
 
 A série de jogos é muito diversificada, sua narrativa quase sempre girando em torno de derrotar um inimigo poderoso que quer dominar o mundo, mas não se prende a uma história, cada jogo conta tem seu jeito único de ambientar o jogador no seu universo único com seus próprios protagonistas, sendo praticamente independentes uns dos outros. Além de easter eggs e referências, poucos elementos se repetem, até mesmo os combates podem ser uma surpresa, com mecânicas novas ou até mesmo um estilo de combate diferente, em alguns títulos tendo batalhas em turno e outros em tempo ativo.
 
 ### First Queen 
+
+##
+
 
 "First Queen" é um jogo digital de RPG desenvolvido e distribuído pela Kure Software Koubou, a qual o jogador controla o "guardião", que delega batalhas para seus subordinados. Eles iram atacar e se defender seguindo as ordens do player, mas suas ações são sempre baseadas em suas respectivas personalidades.
 
@@ -120,11 +125,17 @@ Sua característica de combate se resume ao tempo ativo, onde o jogador deverá 
 
 ### El Dorado Gate
 
+##
+
+
 "El Dorado Gate" é um jogo RPG exclusivo do Japão desenvolvido e publicado pela Capcom para o Dreamcast da Sega, ele foi consiste em 7 volumes que foram lançados bimestralmente de 2000 a 2001. O jogo se resume na exploração tradicional, batalhas por turno, conquista de armas, esses aspectos dependem primordialmente de magias, equipamentos e armas elementais.
 
 Sua história principal aborda a vida de doze pessoas que posteriormente perceberão sua participação numa história muito antiga, a qual se trata de uma briga entre o deus Dios e o rei dos demônios Razin, resultando na derrota de Razin, que foi selado no submundo e assim, ele decidiu dividir o próprio corpo em doze partes sabendo que em algum momento aqueles membros reencarnariam como pessoas e uma vez que se unissem, o rei dos demônios seria revivido.
 
 ### Child Of Light 
+
+##
+
 
 "Child of Light" é um RPG criado pela Ubisoft Montreal, inspirado em contos de fadas, com uma narrativa contada em versos e rimas. O jogo se passa em Lemuria, um mundo mágico e encantador, repleto de criaturas excêntricas como espíritos da floresta, ratos falantes e bruxas malvadas. A protagonista, Aurora, é uma jovem princesa de coração puro que tem a missão de recuperar o sol, a lua e as estrelas, roubados pela Rainha Negra. Conforme Aurora explora esse vasto mundo, ela descobre locais icônicos e enfrenta inimigos poderosos em masmorras.
 
@@ -132,12 +143,17 @@ Durante a jornada, Aurora e seus companheiros, incluindo o vaga-lume Igniculus, 
 
 ### Fantasy Life
 
+##
+
+
 "Fantasy Life" é um RPG de ação desenvolvido pela Level-5 para o Nintendo 3DS, onde os jogadores podem escolher entre várias profissões, conhecidas como "vidas", como mago, pescador, cozinheiro, ferreiro, entre outras. Cada profissão oferece um estilo de jogo único, permitindo que os jogadores explorem o mundo, enfrentem monstros, coletem recursos e realizem missões específicas de acordo com a profissão escolhida. O jogo combina elementos de RPG com simulação de vida, dando uma liberdade rara para o jogador experimentar diferentes estilos de jogo dentro de um mesmo mundo.
 
 Além da jogabilidade diversificada, Fantasy Life também permite uma progressão contínua entre as profissões, já que os jogadores podem trocar de "vida" a qualquer momento sem perder o progresso anterior. Isso incentiva a exploração de todas as profissões, mantendo o jogo dinâmico e sempre interessante. Com gráficos coloridos e um estilo artístico encantador, o jogo foi muito bem recebido por sua acessibilidade e variedade, se tornando um favorito entre os fãs de RPGs no Nintendo 3DS.
 
-
 ### Terra Battle
+
+##
+
 "Terra Battle", criado pelo designer Hironobu Sakaguchi, é um RPG estratégico para dispositivos móveis que combina mecânicas de quebra-cabeça com combates táticos. O jogador organiza equipes de personagens com habilidades únicas e os posiciona em um tabuleiro, onde precisa planejar os movimentos cuidadosamente para derrotar inimigos. O jogo apresenta um sistema de combate baseado em arrastar personagens pelo tabuleiro, onde o posicionamento correto permite realizar ataques poderosos em cadeia.
 
 Com uma narrativa e um elenco de personagens criados por artistas renomados, Terra Battle se destaca não apenas pela jogabilidade estratégica, mas também pelos visuais detalhados e trilha sonora, composta por Nobuo Uematsu, outro artista conhecido da série Final Fantasy. A profundidade do jogo vem da combinação de diferentes personagens e habilidades, permitindo aos jogadores criarem equipes únicas e desenvolverem suas próprias estratégias. Com atualizações constantes e novos conteúdos, Terra Battle conquistou uma base sólida de jogadores e foi amplamente elogiado por sua inovação no gênero de RPGs móveis.
