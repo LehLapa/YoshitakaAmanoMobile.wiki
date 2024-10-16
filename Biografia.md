@@ -15,9 +15,11 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 
 # Trabalhos Significativos e Funções Exercidas
 
-## Square Enix
+## Jogos Digitais
 
-### Franquia Final Fantasy
+### Square Enix
+
+#### Franquia Final Fantasy
 
 - **Final Fantasy (1987)** — Designer de personagem, designer de logo principal e designer gráfico.
 - **Final Fantasy II (1988)** — Designer de personagem, designer de logo principal e designer gráfico.
@@ -40,7 +42,7 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 
 - **Final Fantasy XIII-2 (2011)** — Designer de logo principal.
 
-### Outros Títulos da Franquia Final Fantasy
+#### Outros Títulos da Franquia Final Fantasy
 
 - **Final Fantasy Type-0 (2011)** — Ilustrador da arte promocional, designer de logo principal e designer de imagem.
 - **Dissidia Final Fantasy (2008)** — Designer de logo principal e designer de imagem.
@@ -48,61 +50,76 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 - **Mobius Final Fantasy (2016)** — Designer de logo principal.
 - **Final Fantasy: Brave Exvius (2016)** — Ilustrador da arte promocional e designer de logo principal.
 
-### Franquia Front Mission
+#### Franquia Front Mission
 
 - **Front Mission (1995)** — Designer de personagem.
 - **Front Mission: Gun Hazard (1996)** — Designer de personagem.
 
-### Franquia Lord of Vermilion
+#### Franquia Lord of Vermilion
 - **Lord of Vermilion (2008)** — Ilustrador de cartas.
 - **Lord of Vermilion II (2009)** — Ilustrador de cartas.
 
-### Jogo Solo
+#### Jogo Solo
 - **Lord of Arcana (2010)** — Designer de monstros.
 
-## Kure Software Koubou
-### Franquia First Queen
+### Kure Software Koubou
+#### Franquia First Queen
 - **First Queen (1988)** — Ilustrador da capa de comercialização.
 - **First Queen 2 (1990)** — Ilustrador da capa de comercialização.
 - **First Queen 3 (1993)** — Ilustrador da capa de comercialização.
 
-### Jogos Solos
+#### Jogos Solos
 - **Duel (1989)** — Ilustrador da capa de comercialização.
 - **Duel98 (1989)** — Ilustrador da capa de comercialização.
 - **Kawanakajima Ibunroku (1992)** — Ilustrador da capa de comercialização.
 
-## Atlus
-### Jogo Solo
+### Atlus
+#### Jogo Solo
 - **Kartia: The Word of Fate (1998)** — Designer de arte.
 
-## ASCII Corporation
-### Jogo Solo
+### ASCII Corporation
+#### Jogo Solo
 - **Maten Densetsu (1995)** — Designer de personagem.
 
-## Capcom
-### Jogo Solo
+### Capcom
+#### Jogo Solo
 - **El Dorado Gate (2000–2001)** — Diretor criativo e design adicional.
 
-## Level-5
-### Jogo Solo
+### Level-5
+#### Jogo Solo
 - **Fantasy Life (2012)** — Designer de imagem.
 
-## Compile Heart
-### Jogos Solos
+### Compile Heart
+#### Jogos Solos
 - **Fairy Fencer F (2013)** — Designer de arte.
 - **Arc of Alchemist (2019)** — Designer de imagem.
 
-## Mistwalker
-### Jogo Solo
+### Mistwalker
+#### Jogo Solo
 - **Terra Battle (2014)** — Designer de personagens.
 
-## Ubisoft
-### Jogo Solo
+### Ubisoft
+
+#### Jogo Solo
 - **Child of Light (2014)** — Designer de imagem.
 
-
-## Outros (Próximo lançamento)
+### Outros (Próximo lançamento)
 - **Shinjuku Nexus (forthcoming)** — Ilustrador.
+
+## Outras Mídias
+
+### DC Comics
+
+#### Sandman: The Dream Chasers
+
+Sandman: The Dream Hunters é uma história escrita por Neil Gaiman onde ele adapta uma lenda japonesa antiga e faz uma mistura de mitologias orientais e ocidentais, portanto, para ilustrar o seu livro, Gaiman escolhe Yoshitaka Amano para a versão em prosa (a pedido do próprio ilustrador).
+
+Tanto a lenda quanto a adaptação, contam sobre uma raposa e um texugo que apostam para ver quem conseguiria afastar um monge budista de seu templo e o que ganhasse faria de lá o seu lar, porém quando a raposa foi tentar, ela acabou por se apaixonar pelo monge, agora é onde as histórias se divergem, pois em Sandman, a raposa descobre que demônios querem matá-lo, então vai atrás do senhor do sonho para salvar a vida de seu amado. As mitologias que inspiraram Sandman são a própria história do Sandman, um ser que visita as pessoas e usa a sua areia mágica para as por para dormir e dar bons sonhos às pessoas, e a história de Morfeu (que nomeia o protagonista da história), o deus dos sonhos e filho do deus do sono, Hipnos, ele é um metamorfo alado, capaz de assumir a forma que desejasse, assim ele podia se locomover rapidamente com suas asas grandiosas e se manifestar com a aparência que quisesse nos sonhos.
+
+### Marvel
+
+#### Elektra e Wolverine: The Redeemer
+
 
 # Sobre Seus Trabalhos Significativos
 
