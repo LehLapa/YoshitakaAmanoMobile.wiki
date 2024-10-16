@@ -56,54 +56,72 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 - **Front Mission: Gun Hazard (1996)** — Designer de personagem.
 
 #### Franquia Lord of Vermilion
+
 - **Lord of Vermilion (2008)** — Ilustrador de cartas.
 - **Lord of Vermilion II (2009)** — Ilustrador de cartas.
 
 #### Jogo Solo
+
 - **Lord of Arcana (2010)** — Designer de monstros.
 
 ### Kure Software Koubou
+
 #### Franquia First Queen
+
 - **First Queen (1988)** — Ilustrador da capa de comercialização.
 - **First Queen 2 (1990)** — Ilustrador da capa de comercialização.
 - **First Queen 3 (1993)** — Ilustrador da capa de comercialização.
 
 #### Jogos Solos
+
 - **Duel (1989)** — Ilustrador da capa de comercialização.
 - **Duel98 (1989)** — Ilustrador da capa de comercialização.
 - **Kawanakajima Ibunroku (1992)** — Ilustrador da capa de comercialização.
 
 ### Atlus
+
 #### Jogo Solo
+
 - **Kartia: The Word of Fate (1998)** — Designer de arte.
 
 ### ASCII Corporation
+
 #### Jogo Solo
+
 - **Maten Densetsu (1995)** — Designer de personagem.
 
 ### Capcom
+
 #### Jogo Solo
+
 - **El Dorado Gate (2000–2001)** — Diretor criativo e design adicional.
 
 ### Level-5
+
 #### Jogo Solo
+
 - **Fantasy Life (2012)** — Designer de imagem.
 
 ### Compile Heart
+
 #### Jogos Solos
+
 - **Fairy Fencer F (2013)** — Designer de arte.
 - **Arc of Alchemist (2019)** — Designer de imagem.
 
 ### Mistwalker
+
 #### Jogo Solo
 - **Terra Battle (2014)** — Designer de personagens.
 
 ### Ubisoft
 
 #### Jogo Solo
+
 - **Child of Light (2014)** — Designer de imagem.
 
 ### Outros (Próximo lançamento)
+
 - **Shinjuku Nexus (forthcoming)** — Ilustrador.
 
 ## Outras Mídias
@@ -120,6 +138,9 @@ Tanto a lenda quanto a adaptação, contam sobre uma raposa e um texugo que apos
 
 #### Elektra e Wolverine: The Redeemer
 
+Elektra and Wolverine: The Redeemer é uma mini-série de três volumes sob autoria de Greg Rucka com as ilustrações de Yoshitaka Amano e publicada e distribuída pela Marvel em 2002. A história acompanha o encontro de Elektra, uma ninja assassina, e Wolverine, o famoso mutante canadense, em Nova York, onde ambos tem objetivos opostos que se confrontam com apneas um alvo em comum: Avery. Wolverine precisa o proteger, enquanto Elektra quer matá-lo.
+
+Essa história segue uma linha similar a Sandman, neste caso tendo ilustrações de página inteira com textos estilizados as acompanhando, pois Amano não trabalha com o estilo clássico de histórias em quadrinhos, o que acabou por estender o leque da Marvel, a tirando da narrativa clássica de HQs.
 
 # Sobre Seus Trabalhos Significativos
 
@@ -198,3 +219,7 @@ Com uma narrativa e um elenco de personagens criados por artistas renomados, Ter
 - SUGAI, Emily. O Sonho da Raposa. Emily Sugai, 2012. Disponível em: <a href="https://emiliesugai.com.br/portfolio-item/o-sonho-da-raposa/"> O Sonho da Raposa </a>. Acesso em: 16 de out. de 2024.
 
 - Morfeu: deus do sono e dos sonhos. Significados, c2011-2024. Disponível em: <a href="https://www.significados.com.br/morfeu/"> Morfeu: deus do sono e dos sonhos </a>. Acesso em: 16 de out. de 2024.
+
+- Elektra and Wolverine: The Redeemer. Mundo Fantasma, 21 de nov. de 2014. Disponível em: <a href="https://www.mundofantasma.com/elektra-and-wolverine-the-redeemer/"> Elektra and Wolverine: The Redeemer </a>. Acesso em: 16 de out. de 2024.
+
+- BORGO, Érico. Elektra e Wolverine juntos por Amano e Rucka. Omelete, 23 de jul. de 2001. Disponível em: <a href="https://www.omelete.com.br/quadrinhos/elektra-e-wolverine-juntos-por-amano-e-rucka"> Elektra e Wolverine juntos por Amano e Rucka </a>. Acesso em: 16 de out. de 2024.
