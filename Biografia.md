@@ -118,6 +118,11 @@ First Queen é um jogo digital de RPG desenvolvido e distribuído pela Kure Soft
 
 Sua característica de combate se resume ao tempo ativo, onde o jogador deverá pensar com agilidade para derrotar seus inimigos e desviar de seus ataques. Desse modo, como um jogo de simulação, existem vários grupos de adversários espalhados pelo mundo e com o tempo eles irão se juntar para atacar o castelo, assim o player precisará elaborar estratégias para que não o dominem. 
 
+### El Dorado Gate
+
+El Dorado Gate é um jogo RPG exclusivo do Japão desenvolvido e publicado pela Capcom para o Dreamcast da Sega, ele foi consiste em 7 volumes que foram lançados bimestralmente de 2000 a 2001. O jogo se resume na exploração tradicional, batalhas por turno, conquista de armas, esses aspectos dependem primordialmente de magias, equipamentos e armas elementais.
+
+Sua história principal aborda a vida de doze pessoas que posteriormente perceberão sua participação numa história muito antiga, a qual se trata de uma briga entre o deus Dios e o rei dos demônios Razin, resultando na derrota de Razin, que foi selado no submundo e assim, ele decidiu dividir o próprio corpo em doze partes sabendo que em algum momento aqueles membros reencarnariam como pessoas e uma vez que se unissem, o rei dos demônios seria revivido.
 
 # Referências
 - AMANO, Yoshitaka. Biography. Yoshitaka Amano, c2024. Disponível em: <a href="https://www.yoshitakaamano.com/about"> Biography </a>. Acesso em: 09 de out. de 2024.
@@ -129,3 +134,9 @@ Sua característica de combate se resume ao tempo ativo, onde o jogador deverá 
 - Yoshitaka Amano. Moby Games, 26 de set. de 2024. Disponível em: <a href="https://www.mobygames.com/person/33345/yoshitaka-amano/"> Yoshitaka Amano </a>. Acesso em: 14 de out. de 2024.
 
 - Uma introdução a Final Fantasy. PlayStation, c2024. Disponível em: <a href="https://www.playstation.com/pt-br/final-fantasy/"> O guia PlayStation para Final Fantasy </a>. Acesso em: 15 de out. de 2024.
+
+- Kure Software Koubou. FirstQueen1 NEXT. Steam, 03 de jun. de 2020. Disponível em: <a href="https://store.steampowered.com/app/1277320/FirstQueen1_NEXT/?l=portuguese"> FirstQueen1 NEXT </a>. Acesso em: 16 de out. de 2024.
+
+- El Dorado Gate. Capcom Wiki Fandom, [s.d.]. Disponível em: <a href="https://capcom.fandom.com/wiki/El_Dorado_Gate"> El Dorado Gate </a>. Acesso em: 16 de out. de 2024.
+
+- El Dorado Gate Volume 1. Moby Games, 15 de out. de 2024. Disponível em: <a href="https://www.mobygames.com/game/15420/eldorado-gate-volume-1/"> El Dorado Gate Volume 1 </a>. Acesso em: 16 de out. de 2024.
