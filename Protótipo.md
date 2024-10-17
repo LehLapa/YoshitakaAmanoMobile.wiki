@@ -18,7 +18,7 @@ Quer saber mais sobre os widgets, suas implementações e parâmetros no aplicat
 
 # Tela - Home
 
-IMAGEM AQUI 
+<img width="500" src="https://github.com/user-attachments/assets/64b91cad-3977-45ac-b83c-1d9aaf51695d">
 
 #### Finalidade da Tela
 
@@ -26,7 +26,7 @@ Na tela home, de forma simples, o título será acompanhado pelo nome do artista
 
 # Tela - Biografia 
 
-IMAGEM AQUI 
+<img width="500" src="https://github.com/user-attachments/assets/8e3baacc-67b4-4fc6-9480-2f2bcbb0794c">
 
 #### Finalidade da Tela
 
@@ -34,7 +34,7 @@ Na tela de biografia, será apresentada a história de Yoshitaka Amano. Em segui
 
 # Navegação - Sobre a empresa
 
-IMAGEM AQUI 
+<img width="500" src="https://github.com/user-attachments/assets/66bc967d-558f-40e9-884d-11c112dec9a4">
 
 #### Finalidade da Tela
 
@@ -42,7 +42,7 @@ Como mencionado, na lista que aborda as empresas e cargos ocupados pelo artista,
 
 # Tela - Obras 
 
-IMAGEM AQUI 
+<img width="500" src="https://github.com/user-attachments/assets/7a537e0d-86a8-4fc2-b57b-5a14b9038bf3">
 
 #### Finalidade da Tela
 
