@@ -124,19 +124,19 @@ Por fim, na década de 90, Yoshitaka teve reconhecimento internacional e fundou 
 
 - **Shinjuku Nexus (forthcoming)** — Ilustrador.
 
-## Outras Mídias
+# Outras Mídias
 
-### DC Comics
+## DC Comics
 
-#### Sandman: The Dream Chasers
+### Sandman: The Dream Chasers
 
 Sandman: The Dream Hunters é uma história escrita por Neil Gaiman onde ele adapta uma lenda japonesa antiga e faz uma mistura de mitologias orientais e ocidentais, portanto, para ilustrar o seu livro, Gaiman escolhe Yoshitaka Amano para a versão em prosa (a pedido do próprio ilustrador).
 
 Tanto a lenda quanto a adaptação, contam sobre uma raposa e um texugo que apostam para ver quem conseguiria afastar um monge budista de seu templo e o que ganhasse faria de lá o seu lar, porém quando a raposa foi tentar, ela acabou por se apaixonar pelo monge, agora é onde as histórias se divergem, pois em Sandman, a raposa descobre que demônios querem matá-lo, então vai atrás do senhor do sonho para salvar a vida de seu amado. As mitologias que inspiraram Sandman são a própria história do Sandman, um ser que visita as pessoas e usa a sua areia mágica para as por para dormir e dar bons sonhos às pessoas, e a história de Morfeu (que nomeia o protagonista da história), o deus dos sonhos e filho do deus do sono, Hipnos, ele é um metamorfo alado, capaz de assumir a forma que desejasse, assim ele podia se locomover rapidamente com suas asas grandiosas e se manifestar com a aparência que quisesse nos sonhos.
 
-### Marvel
+## Marvel
 
-#### Elektra e Wolverine: The Redeemer
+### Elektra e Wolverine: The Redeemer
 
 Elektra and Wolverine: The Redeemer é uma mini-série de três volumes sob autoria de Greg Rucka com as ilustrações de Yoshitaka Amano e publicada e distribuída pela Marvel em 2002. A história acompanha o encontro de Elektra, uma ninja assassina, e Wolverine, o famoso mutante canadense, em Nova York, onde ambos tem objetivos opostos que se confrontam com apneas um alvo em comum: Avery. Wolverine precisa o proteger, enquanto Elektra quer matá-lo.
 
