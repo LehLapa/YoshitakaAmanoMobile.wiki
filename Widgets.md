@@ -57,28 +57,28 @@ O widget ListView cria uma lista rolável, ideal para exibir muitos itens de for
 
 ```
 child:ListView.builder(
-  itemCount: ,
+  itemCount: , // define a quantidade de itens da lista
   shrinkWrap: ,
-  padding: ,
-  scrollDirection: ,
-  controller: ,
+  padding: , // define o espaçamento da lista
+  scrollDirection: , // define a direção da lista
+  controller: , // define o controle da lista
   clipBehavior: ,
   itemBuilder: (BuildContext ctx, index){
     return Card( 
       child: ListTile(
-        leading: CircleAvatar(backgroundImage: AssetImage(exemplo[index].img),),
-        title: Text(exemplo[index].nome, style: const TextStyle(color: ),),
-        subtitle: Text(exemplo[index].descricao.toString(), style: const TextStyle(color: ),),
-        hoverColor: const Color.fromARGB(255, 15, 66, 107),
-        selectedTileColor: ,
-        tileColor: ,
-        contentPadding: const EdgeInsets.all(5),
-        onTap: () =>  Navigator.push(
+        leading: CircleAvatar(backgroundImage: AssetImage(exemplo[index].img),), // define uma imagem para ficar na frente do card
+        title: Text(exemplo[index].nome, style: const TextStyle(color: ),), // define o título do item com cor
+        subtitle: Text(exemplo[index].descricao.toString(), style: const TextStyle(color: ),), // define o subtítulo do item com cor
+        hoverColor: , // muda a cor do item ao passar o mouse por cima
+        selectedTileColor: , // define a cor do item selecionado
+        tileColor: , // define a cor de cada item da lista
+        contentPadding: const EdgeInsets.all(5), // define o espaçamento entre o conteúdo do card
+        onTap: () =>  Navigator.push( // quando clica em um dos cards, muda para outra página
           context,
           MaterialPageRoute(builder:
             (context) => const ExemploPag(),
-            settings: RouteSettings(
-            arguments:exemplo[index],
+            settings: RouteSettings( // define configurações para a navegação
+            arguments:exemplo[index], // como argumentos, pega os itens do mesmo index do card da lista exemplo e manda para a página
             ),
           ),
         ),
