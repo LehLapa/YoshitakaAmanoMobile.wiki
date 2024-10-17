@@ -55,6 +55,19 @@ Image.asset(
 
 O widget ListView ria uma lista rolável, ideal para exibir muitos itens de forma organizada, como textos ou imagens, quando o conteúdo não cabe todo na tela de uma vez.
 
+```
+ListView(
+  children: [ // lista de widgets filhos
+    Container( // um contêiner que pode conter outros widgets
+      child: Text('Item 1'), // texto do item
+    ),
+    Container(
+      child: Text('Item 2'),
+    ),
+  ],
+  scrollDirection: Axis.vertical, // define a direção da rolagem
+),
+```
 ## BottomNavegationBar
 
 Esse widget fica na parte inferior da tela e é responsável pela navegação. Na aplicação, a BottomNavigationBar é o principal meio de navegação entre as telas, mostrando o nome e ícones utilizados, ele terá um gradiente em dourado e seguindo para tons mais escuros na mesma paleta.
@@ -63,14 +76,65 @@ Esse widget fica na parte inferior da tela e é responsável pela navegação. N
 
 É um widget altamente flexível que pode ser usado para criar layouts complexos. Ele é frequentemente utilizado para adicionar padding, margens, bordas, cor de fundo.
 
+```
+Container(
+  height: 100, // define a altura do contêiner
+  width: 100, // define a largura do contêiner
+  decoration: BoxDecoration( // estiliza o contêiner
+    color: Colors.blue, // define a cor de fundo
+    borderRadius: BorderRadius.circular(10), // define as bordas arredondadas
+  ),
+  child: Center( // centraliza o filho dentro do contêiner
+    child: Text('Texto'), // texto dentro do contêiner
+  ),
+),
+```
+
 ## CarouselView
 
 O CarouselView é um widget que exibe uma série de itens em um formato de carrossel, permitindo que os usuários deslizem horizontalmente entre eles. Seu objetivo é mostrar imagens ou textos de forma interativa.
 
+```
+CarouselSlider(
+  items: [ // lista de itens a serem exibidos
+    Image.network('https://example.com/imagem1.jpg'), // imagem do primeiro item
+    Image.network('https://example.com/imagem2.jpg'), // imagem do segundo item
+  ],
+  options: CarouselOptions( // opções de configuração do carrossel
+    autoPlay: true, // ativa a reprodução automática
+    enlargeCenterPage: true, // destaca o item do centro
+  ),
+),
+```
 ## SingleChildScrollView
 
 É um contêiner único que permite ao usuário rolar a tela para visualizar todo o conteúdo dentro do widget. No aplicativo, a SingleChildScrollView será utilizado em todas as telas que possuem mais informações.
 
+```
+SingleChildScrollView(
+  child: Column( // permite rolar o conteúdo verticalmente
+    children: [ // lista de widgets filhos
+      Text('Item 1'), // primeiro item
+      Text('Item 2'), // segundo item
+      // adicione mais itens aqui
+    ],
+  ),
+),
+```
+
 ## ElevatedButton
 
 O widget ElevatedButton é usado para criar botões com destaque, como "Enviar", "Salvar" e "Compartilhar". Sua função é permitir que o usuário seja redirecionado para o site oficial do artista. 
+
+```
+ElevatedButton(
+  onPressed: () { // ação a ser realizada quando o botão for pressionado
+    print('Botão pressionado!'); // exemplo de ação
+  },
+  child: Text('Clique aqui'), // texto exibido no botão
+  style: ElevatedButton.styleFrom( // estilo do botão
+    primary: Colors.blue, // define a cor de fundo do botão
+    onPrimary: Colors.white, // define a cor do texto no botão
+  ),
+),
+```
