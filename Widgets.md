@@ -16,13 +16,40 @@ Nessa guia, será apresentado os widgets que vamos utilizar, suas respectivas de
 
 É um widget gráfico que mostra ícones previamente definidos no armazenamento do Flutter. Na aplicação, esse widget está inserido na BottomNavigationBar
 
+```
+Icon(
+  Icons., // define qual vai ser o ícone exibido
+  color: // define a cor do ícone
+)
+```
+
 ## Text 
 
 Esse widget armazena uma sequência de texto simples com uma estilização específica, que pode ser configurada por meio da propriedade "style". O widget será utilizado em todo o aplicativo e conterá textos provenientes de um objeto.
 
+```
+Text(
+  '',
+  textAlign: , // define o alinhamento do texto
+  style: TextStyle( // estiliza o texto
+    fontFamily: , // define a fonte do texto
+    fontSize: , // define o tamanho do texto
+    color: , // define a cor do texto
+  ),
+),
+```
+
 ## Image 
 
 Esse widget exibe imagens, tanto da internet via URL quanto imagens locais. No aplicativo, ele será responsável por carregar imagens locais e estará presente em toda a aplicação.
+
+```
+Image.asset(
+  '', // caminho do local da imagem
+  width: , // define a largura
+  height: , // define a altura da imagem
+),
+```
 
 ## ListView
 
