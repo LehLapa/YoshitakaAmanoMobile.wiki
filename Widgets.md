@@ -29,7 +29,7 @@ Esse widget armazena uma sequência de texto simples com uma estilização espec
 
 ```
 Text(
-  '',
+  exemplo.nome, // puxa o texto do atributo nome do objeto exemplo
   textAlign: , // define o alinhamento do texto
   style: TextStyle( // estiliza o texto
     fontFamily: , // define a fonte do texto
@@ -45,7 +45,7 @@ Esse widget exibe imagens, tanto da internet via URL quanto imagens locais. No a
 
 ```
 Image.asset(
-  '', // caminho do local da imagem
+  exemplo.img, // caminho do local da imagem, neste caso está pegando pelo atributo do objeto
   width: , // define a largura
   height: , // define a altura da imagem
 ),
@@ -68,7 +68,7 @@ ListView(
   scrollDirection: Axis.vertical, // define a direção da rolagem
 ),
 ```
-## BottomNavegationBar
+## BottomNavigationBar
 
 Esse widget fica na parte inferior da tela e é responsável pela navegação. Na aplicação, a BottomNavigationBar é o principal meio de navegação entre as telas, mostrando o nome e ícones utilizados, ele terá um gradiente em dourado e seguindo para tons mais escuros na mesma paleta.
 
@@ -97,8 +97,8 @@ O CarouselView é um widget que exibe uma série de itens em um formato de carro
 ```
 CarouselSlider(
   items: [ // lista de itens a serem exibidos
-    Image.network('https://example.com/imagem1.jpg'), // imagem do primeiro item
-    Image.network('https://example.com/imagem2.jpg'), // imagem do segundo item
+    Image.asset(exemplo.img), // imagem do primeiro item
+    Image.asset(exemplo.img2), // imagem do segundo item
   ],
   options: CarouselOptions( // opções de configuração do carrossel
     autoPlay: true, // ativa a reprodução automática
@@ -114,8 +114,8 @@ CarouselSlider(
 SingleChildScrollView(
   child: Column( // permite rolar o conteúdo verticalmente
     children: [ // lista de widgets filhos
-      Text('Item 1'), // primeiro item
-      Text('Item 2'), // segundo item
+      Text(exemplo.titulo), // primeiro item
+      Text(exemplo.descricao), // segundo item
       // adicione mais itens aqui
     ],
   ),
@@ -131,10 +131,10 @@ ElevatedButton(
   onPressed: () { // ação a ser realizada quando o botão for pressionado
     print('Botão pressionado!'); // exemplo de ação
   },
-  child: Text('Clique aqui'), // texto exibido no botão
+  child: Text(exemplo.botao), // texto exibido no botão
   style: ElevatedButton.styleFrom( // estilo do botão
-    primary: Colors.blue, // define a cor de fundo do botão
-    onPrimary: Colors.white, // define a cor do texto no botão
+    primary: , // define a cor de fundo do botão
+    onPrimary: , // define a cor do texto no botão
   ),
 ),
 ```
