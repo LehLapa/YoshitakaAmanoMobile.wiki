@@ -38,6 +38,8 @@ Esse widget fica na parte inferior da tela e é responsável pela navegação. N
 
 ## CarouselView
 
+O CarouselView é um widget que exibe uma série de itens em um formato de carrossel, permitindo que os usuários deslizem horizontalmente entre eles. Seu objetivo é mostrar imagens ou textos de forma interativa.
+
 ## SingleChildScrollView
 
 É um contêiner único que permite ao usuário rolar a tela para visualizar todo o conteúdo dentro do widget. No aplicativo, a SingleChildScrollView será utilizado em todas as telas que possuem mais informações.
