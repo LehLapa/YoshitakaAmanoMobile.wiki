@@ -97,14 +97,14 @@ Esse widget fica na parte inferior da tela e é responsável pela navegação. N
 
 ```
 Container(
-  height: 100, // define a altura do contêiner
-  width: 100, // define a largura do contêiner
+  height: , // define a altura do contêiner
+  width: , // define a largura do contêiner
   decoration: BoxDecoration( // estiliza o contêiner
-    color: Colors.blue, // define a cor de fundo
+    color: , // define a cor de fundo
     borderRadius: BorderRadius.circular(10), // define as bordas arredondadas
   ),
   child: Center( // centraliza o filho dentro do contêiner
-    child: Text('Texto'), // texto dentro do contêiner
+    child: Text(exemplo.texto), // texto dentro do contêiner
   ),
 ),
 ```
