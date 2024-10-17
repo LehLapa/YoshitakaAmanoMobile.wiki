@@ -53,32 +53,32 @@ Image.asset(
 
 ## ListView
 
-O widget ListView ria uma lista rolável, ideal para exibir muitos itens de forma organizada, como textos ou imagens, quando o conteúdo não cabe todo na tela de uma vez.
+O widget ListView cria uma lista rolável, ideal para exibir muitos itens de forma organizada, como textos ou imagens, quando o conteúdo não cabe todo na tela de uma vez.
 
 ```
 child:ListView.builder(
-  itemCount: 6,
-  shrinkWrap: true,
-  padding: const EdgeInsets.all(5),
-  scrollDirection: Axis.vertical,
-  controller: _controller,
-  clipBehavior: Clip.antiAlias,
+  itemCount: ,
+  shrinkWrap: ,
+  padding: ,
+  scrollDirection: ,
+  controller: ,
+  clipBehavior: ,
   itemBuilder: (BuildContext ctx, index){
     return Card( 
       child: ListTile(
-        leading: CircleAvatar(backgroundImage: AssetImage(cenarios[index].img),),
-        title: Text(cenarios[index].nome, style: const TextStyle(color: Color.fromARGB(255, 255, 187, 0)),),
-        subtitle: Text(cenarios[index].nomeReal.toString(), style: const TextStyle(color: Color.fromARGB(255, 163, 119, 23)),),
+        leading: CircleAvatar(backgroundImage: AssetImage(exemplo[index].img),),
+        title: Text(exemplo[index].nome, style: const TextStyle(color: ),),
+        subtitle: Text(exemplo[index].descricao.toString(), style: const TextStyle(color: ),),
         hoverColor: const Color.fromARGB(255, 15, 66, 107),
-        selectedTileColor: const Color.fromARGB(255, 53, 0, 102),
+        selectedTileColor: ,
+        tileColor: ,
         contentPadding: const EdgeInsets.all(5),
-        tileColor: const Color.fromARGB(255, 0, 20, 49),
         onTap: () =>  Navigator.push(
           context,
           MaterialPageRoute(builder:
-            (context) => const CenarioPag(),
+            (context) => const ExemploPag(),
             settings: RouteSettings(
-            arguments:cenarios[index],
+            arguments:exemplo[index],
             ),
           ),
         ),
