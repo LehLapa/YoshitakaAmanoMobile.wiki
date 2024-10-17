@@ -56,17 +56,36 @@ Image.asset(
 O widget ListView ria uma lista rolável, ideal para exibir muitos itens de forma organizada, como textos ou imagens, quando o conteúdo não cabe todo na tela de uma vez.
 
 ```
-ListView(
-  children: [ // lista de widgets filhos
-    Container( // um contêiner que pode conter outros widgets
-      child: Text('Item 1'), // texto do item
-    ),
-    Container(
-      child: Text('Item 2'),
-    ),
-  ],
-  scrollDirection: Axis.vertical, // define a direção da rolagem
-),
+child:ListView.builder(
+  itemCount: 6,
+  shrinkWrap: true,
+  padding: const EdgeInsets.all(5),
+  scrollDirection: Axis.vertical,
+  controller: _controller,
+  clipBehavior: Clip.antiAlias,
+  itemBuilder: (BuildContext ctx, index){
+    return Card( 
+      child: ListTile(
+        leading: CircleAvatar(backgroundImage: AssetImage(cenarios[index].img),),
+        title: Text(cenarios[index].nome, style: const TextStyle(color: Color.fromARGB(255, 255, 187, 0)),),
+        subtitle: Text(cenarios[index].nomeReal.toString(), style: const TextStyle(color: Color.fromARGB(255, 163, 119, 23)),),
+        hoverColor: const Color.fromARGB(255, 15, 66, 107),
+        selectedTileColor: const Color.fromARGB(255, 53, 0, 102),
+        contentPadding: const EdgeInsets.all(5),
+        tileColor: const Color.fromARGB(255, 0, 20, 49),
+        onTap: () =>  Navigator.push(
+          context,
+          MaterialPageRoute(builder:
+            (context) => const CenarioPag(),
+            settings: RouteSettings(
+            arguments:cenarios[index],
+            ),
+          ),
+        ),
+      ),
+    );
+  },
+)
 ```
 ## BottomNavigationBar
 
