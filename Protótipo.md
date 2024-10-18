@@ -24,7 +24,15 @@ Quer saber mais sobre os widgets, suas implementações e parâmetros no aplicat
 
 #### Finalidade da Tela
 
-Na tela home, de forma simples, o título será acompanhado pelo nome do artista em destaque e também apresentará um carrossel de imagens de Yoshitaka Amano, incluindo fotos que retratam sua vida e trajetória. Na parte inferior, será possível visualizar a barra de navegação, com ícones que redirecionam para outras telas, onde serão contadas sua história e suas obras. 
+Na tela home, de forma simples, o título será acompanhado pelo nome do artista em destaque e também apresentará um carrossel de imagens de Yoshitaka Amano, incluindo fotos que retratam sua vida e trajetória. A seguir, também é apresentado um breve textp sobre Amano que logo após, apresenta um botão, redirecionando para página (Tela - Final Fantasy). Na parte inferior, será possível visualizar a barra de navegação, com ícones que redirecionam para outras telas, onde serão contadas sua história e suas obras. 
+
+# Navegação - Tela Final Fantasy
+
+<img width="500" src="">
+
+#### Finalidade da Tela
+
+Na tela sobre Final Fantasy, será exibida a capa do jogo acompanhada de uma descrição mais detalhada. Além disso, serão apresentados outros títulos da franquia que complementam a saga. Ao final da página, haverá a exibição de um vídeo que retrata a evolução de Final Fantasy, desde seu lançamento até o ano atual.
 
 # Tela - Biografia 
 
@@ -40,7 +48,7 @@ Na tela de biografia, será apresentada a história de Yoshitaka Amano. Em segui
 
 #### Finalidade da Tela
 
-Como mencionado, na lista que aborda as empresas e cargos ocupados pelo artista, será possível clicar na área específica para ser redirecionado a uma tela que apresentará informações sobre o jogo ao qual Yoshitaka Amano contribuiu, incluindo sua respectiva descrição. O mesmo se aplica para as empresas, com detalhes sobre sua história.
+Como mencionado, na lista que aborda as empresas e cargos ocupados pelo artista, será possível clicar na área específica para ser redirecionado a uma tela que apresentará informações sobre os jogos ao qual Yoshitaka Amano contribuiu, incluindo sua respectiva descrição. O mesmo se aplica para as empresas, com detalhes sobre sua história.
 
 # Tela - Obras 
 
