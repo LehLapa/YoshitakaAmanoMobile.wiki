@@ -28,7 +28,7 @@ Na tela home, de forma simples, o título será acompanhado pelo nome do artista
 
 # Navegação - Tela Final Fantasy
 
-<img width="500" src="">
+<img width="500" src="https://github.com/user-attachments/assets/76af73fd-0a9b-4f39-97e7-457dbcc5065f">
 
 #### Finalidade da Tela
 
