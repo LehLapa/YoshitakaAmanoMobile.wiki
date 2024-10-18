@@ -97,7 +97,7 @@ bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fun
     Container(
       decoration: const BoxDecoration(
         gradient: LinearGradient(
-          begin: , // define o início do gradietne
+          begin: , // define o início do gradiente
           end: , // define o fim do gradiente
           colors: [
             // define as cores do gradiente
