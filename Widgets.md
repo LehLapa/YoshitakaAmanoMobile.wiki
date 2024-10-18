@@ -9,7 +9,7 @@ Nessa guia, será apresentado os widgets que vamos utilizar, suas respectivas de
 - (7) CarouselView
 - (8) SingleChildScrollView
 - (9) ElevatedButton
-
+- (10) Video
 # Widgets 
 
 ## Icon 
