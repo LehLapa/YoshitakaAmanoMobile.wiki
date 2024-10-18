@@ -91,6 +91,41 @@ child:ListView.builder(
 
 Esse widget fica na parte inferior da tela e é responsável pela navegação. Na aplicação, a BottomNavigationBar é o principal meio de navegação entre as telas, mostrando o nome e ícones utilizados, ele terá um gradiente em dourado e seguindo para tons mais escuros na mesma paleta.
 
+```
+bottomNavigationBar: Stack( // faz com que a BottomNavigationBar possa ter o fundo como gradiente e que os itens apareçam na frente
+  children: [
+    Container(
+      decoration: const BoxDecoration(
+        gradient: LinearGradient(
+          begin: , // define o início do gradietne
+          end: , // define o fim do gradiente
+          colors: [
+            // define as cores do gradiente
+          ],
+        ),
+      ),
+            ),
+            height: // define altura do container para ser a mesma da BottomNavigationBar
+          ),
+    BottomNavigationBar(
+      backgroundColor: , // define a cor de fundo 
+      elevation: , // define a elevação
+      type: , // define o tipo da BottomNavigationBar
+      fixedColor: , // define a cor do item selecionado
+      unselectedItemColor: , // define a cor dos itens não selecionados
+      currentIndex: , // define o index/opçao atual
+      onTap: (){}, // define qual ação será feita quando clicar no item
+      items: const [ // itens da BottomNavigationBar
+        BottomNavigationBarItem(
+          icon: // define o ícone
+          label: // define a "etiqueta"/o nome do item
+        ),
+      ], 
+    ),
+  ]
+),
+```
+
 ## Container 
 
 É um widget altamente flexível que pode ser usado para criar layouts complexos. Ele é frequentemente utilizado para adicionar padding, margens, bordas, cor de fundo.
