@@ -13,6 +13,8 @@ Todas as páginas a seguir, exibiram suas respectivas finalidades e widgets que 
 - (7) CarouselView
 - (8) SingleChildScrollView
 - (9) ElevatedButton
+- (10) Video
+- (11) 
 
 Quer saber mais sobre os widgets, suas implementações e parâmetros no aplicativo? Acesse: [Widgets do Aplicativo](https://github.com/LehLapa/YoshitakaAmanoMobile/wiki/Widgets)
 
