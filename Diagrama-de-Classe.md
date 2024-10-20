@@ -1,1 +1,3 @@
-Ao decorrer do projeto, essa página será atualizada!
+# Estudo de Casos 
+
+# Diagrama de Classes
