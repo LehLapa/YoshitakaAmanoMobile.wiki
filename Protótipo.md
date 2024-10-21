@@ -19,23 +19,23 @@ Quer saber mais sobre os widgets, suas implementações e parâmetros no aplicat
 
 # Tela - Home
 
-<img width="500" src="https://github.com/user-attachments/assets/64b91cad-3977-45ac-b83c-1d9aaf51695d">
+<img width="500" src="https://github.com/user-attachments/assets/409bf717-acb9-425d-92d7-08f21306c715">
 
 #### Finalidade da Tela
 
-Na tela home, de forma simples, o título será acompanhado pelo nome do artista em destaque e também apresentará um carrossel de imagens de Yoshitaka Amano, incluindo fotos que retratam sua vida e trajetória. A seguir, também é apresentado um breve textp sobre Amano que logo após, apresenta um botão, redirecionando para página (Tela - Final Fantasy). Na parte inferior, será possível visualizar a barra de navegação, com ícones que redirecionam para outras telas, onde serão contadas sua história e suas obras. 
+Na tela home, de forma simples, o título será acompanhado pelo nome do artista em destaque e também apresentará um carrossel de imagens de Yoshitaka Amano, incluindo fotos que retratam sua vida e trajetória. A seguir, também é apresentado um breve texto sobre Amano que logo após, é exibido um botão, redirecionando para página "Tela - Final Fantasy" (Tela será descrita no tópico abaixo). Na parte inferior, será possível visualizar a barra de navegação, com ícones que conduz o usuário para outras telas, onde serão contadas sua história e suas obras. 
 
 # Navegação - Tela Final Fantasy
 
-<img width="500" src="https://github.com/user-attachments/assets/76af73fd-0a9b-4f39-97e7-457dbcc5065f">
+<img width="500" src="https://github.com/user-attachments/assets/907f469a-4ace-4592-bf71-800c294c4073">
 
 #### Finalidade da Tela
 
-Na tela sobre Final Fantasy, será exibida a capa do jogo acompanhada de uma descrição mais detalhada. Além disso, serão apresentados outros títulos da franquia que complementam a saga. Ao final da página, haverá a exibição de um vídeo que retrata a evolução de Final Fantasy, desde seu lançamento até o ano atual.
+Na tela sobre Final Fantasy, será exibida a capa do jogo acompanhada de uma descrição mais detalhada. Além disso, serão apresentados outros títulos da franquia que complementam a saga, em formato de tópicos. Ao final da página, haverá a exibição de um vídeo que retrata a evolução de Final Fantasy, desde seu lançamento (1987) até o ano atual (2024).
 
 # Tela - Biografia 
 
-<img width="500" src="https://github.com/user-attachments/assets/8e3baacc-67b4-4fc6-9480-2f2bcbb0794c">
+<img width="500" src="https://github.com/user-attachments/assets/a8403139-14d7-4ac7-9e8b-4b63b0a5d2f9">
 
 #### Finalidade da Tela
 
@@ -43,7 +43,7 @@ Na tela de biografia, será apresentada a história de Yoshitaka Amano. Em segui
 
 # Navegação - Sobre a empresa
 
-<img width="500" src="https://github.com/user-attachments/assets/66bc967d-558f-40e9-884d-11c112dec9a4">
+<img width="500" src="https://github.com/user-attachments/assets/46f269da-1fa8-48ca-8ed9-157f8fa51055">
 
 #### Finalidade da Tela
 
@@ -51,7 +51,7 @@ Como mencionado, na lista que aborda as empresas e cargos ocupados pelo artista,
 
 # Tela - Obras 
 
-<img width="500" src="https://github.com/user-attachments/assets/7a537e0d-86a8-4fc2-b57b-5a14b9038bf3">
+<img width="500" src="https://github.com/user-attachments/assets/fa967d65-a93a-4db1-87b6-c7583dcaa0f1">
 
 #### Finalidade da Tela
 
