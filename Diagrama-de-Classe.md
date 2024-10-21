@@ -1,13 +1,11 @@
 # Estudo de Casos 
 
 **Descrição:**
-
 Em primeiro plano, o aplicativo se inicia com o título, sendo o nome do artista e um carrossel de fotos do mesmo, a seguir é apresentado uma breve descrição e um botão, que redireciona o usuário para uma página que faz referência ao jogo mais conhecido e contribuído pelo profissional. De volta à tela principal, na parte inferior, são apresentados ícones interativos  que conduzem para a tela de Biografia e Obras Autorais do artista. 
 Conseguinte, durante o aplicativo, o usuário conhece a biografia do artista e se preferir, pode ser redirecionado ao site oficial quando clicar no botão exibido. Desse modo, é apresentado às empresas que Yoshitaka Amano trabalhou ao longo de sua vida e os jogos da mesma empresa que foram agregados pelos conhecimentos de Amano. 
 Por fim, será apresentado suas obras autorais, com suas respectivas nomenclaturas, descrições, artes, etc…, todos sendo exibidos de maneira dinâmica e consistente.
 
 **Classes:**
-
 A classe “Yoshitaka” armazena os textos que complementarão a tela, seu nome, biografia, imagens e um caminho externo que redireciona para o site oficial. Essa classe tem ligação direta com a classe “Obra” por ser o autor principal das artes (associação de composição), também, associação com a classe “Empresa” por ser contratado por elas e auxiliar no âmbito artístico nos projetos (associação de agregação) e por fim, ligação com a classe “Colab” que representa suas colaborações, jogos ao qual ele foi uma das chaves para produzir o jogo (associação binária). Ainda na classe Yoshitaka, os métodos “navegarCarrossel” representam vagar entre as imagens que estarão dispostas na tela principal e o método “abrirSite”, permitindo ao usuário clicar e direcioná-lo para o site oficial do artista.
 
 A classe “Obra”, de maneira objetiva, apresenta as categorias das obras, imagens e descrição das mesmas. Sendo exibidas em formato de carrossel e possui um método para navegar entre as imagens.
