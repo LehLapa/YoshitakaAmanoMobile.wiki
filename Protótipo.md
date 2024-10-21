@@ -43,7 +43,7 @@ Na tela de biografia, será apresentada a história de Yoshitaka Amano. Em segui
 
 # Navegação - Sobre a empresa
 
-<img width="500" src="https://github.com/user-attachments/assets/46f269da-1fa8-48ca-8ed9-157f8fa51055">
+<img width="500" src="https://github.com/user-attachments/assets/58dcb4da-4d6b-4b54-9fb4-eda2e0f7831a">
 
 #### Finalidade da Tela
 
