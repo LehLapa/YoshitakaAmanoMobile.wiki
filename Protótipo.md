@@ -27,7 +27,7 @@ Na tela home, de forma simples, o título será acompanhado pelo nome do artista
 
 # Navegação - Tela Final Fantasy
 
-<img width="500" src="https://github.com/user-attachments/assets/907f469a-4ace-4592-bf71-800c294c4073">
+<img width="500" src="https://github.com/user-attachments/assets/867db52e-0171-452a-897a-76c52563d376">
 
 #### Finalidade da Tela
 
@@ -51,7 +51,7 @@ Como mencionado, na lista que aborda as empresas e cargos ocupados pelo artista,
 
 # Tela - Obras 
 
-<img width="500" src="https://github.com/user-attachments/assets/fa967d65-a93a-4db1-87b6-c7583dcaa0f1">
+<img width="500" src="https://github.com/user-attachments/assets/edb5dcb3-7787-4297-b5bc-e7ffec49fbc7">
 
 #### Finalidade da Tela
 
