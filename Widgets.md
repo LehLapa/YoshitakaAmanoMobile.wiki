@@ -12,14 +12,19 @@ Nessa guia, será apresentado os widgets que vamos utilizar, suas respectivas de
 - (10) Video
 # Widgets 
 
-## Icon 
+## IconButton
 
-É um widget gráfico que mostra ícones previamente definidos no armazenamento do Flutter. Na aplicação, esse widget está inserido na BottomNavigationBar
+O IconButton no Flutter é um widget que cria um botão com um ícone. 
 
 ```
-Icon(
-  Icons., // define qual vai ser o ícone exibido
-  color: // define a cor do ícone
+IconButton(
+  icon: Icon(Icons.<icon_name>), // Ícone que será exibido
+  onPressed: () { 
+    // Ação que será executada ao pressionar o botão
+  },
+  color: Colors.<cor_desejada>,   // Cor do ícone
+  iconSize: 24.0,                // Tamanho do ícone
+  tooltip: 'Descrição do botão', // Texto que aparece ao manter o botão pressionado
 )
 ```
 
