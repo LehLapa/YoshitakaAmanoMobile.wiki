@@ -197,3 +197,23 @@ ElevatedButton(
   ),
 ),
 ```
+
+## Video 
+
+O widget de vídeo no Flutter é o VideoPlayer, usado para reproduzir vídeos de arquivos locais ou URLs. Ele precisa de um VideoPlayerController, que controla o vídeo (play, pause, etc.). Para funcionar, o vídeo deve ser inicializado com o controlador.
+
+```
+late VideoPlayerController _videoPlayerController;
+
+@override
+void initState(){
+  super.initState();
+  _videoPlayerController = VideoPlayerController.asset(
+    'video/enduro.mp4'
+    )..initialize().then((_){
+      setState((){
+
+      });
+    });
+} //define o estado do vídeo
+```
