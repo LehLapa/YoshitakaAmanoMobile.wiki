@@ -39,11 +39,13 @@ Na tela sobre Final Fantasy, será exibida a capa do jogo acompanhada de uma des
 
 #### Finalidade da Tela
 
-Na tela de biografia, será apresentada a história de Yoshitaka Amano. Em seguida, um botão estará disponível para redirecioná-lo ao site oficial do artista. Ao longo da página, serão exibidas as empresas às quais o profissional contribuiu, juntamente com uma breve descrição dos trabalhos realizados por Amano. Como mencionado anteriormente, na parte inferior da tela há uma barra de navegação que permite transitar entre as diferentes telas. Por fim, nessa tela, o avaliador poderá utilizar o "scroll" (deslizar a tela para visualizar conteúdo adicional).
+Na tela de biografia, será apresentada a história de Yoshitaka Amano. Em seguida, um botão estará disponível para redirecioná-lo ao site oficial do artista. Ao longo da página, serão exibidas as empresas às quais o profissional contribuiu, juntamente com uma breve descrição dos trabalhos realizados por Amano. Como mencionado anteriormente, na parte inferior da tela há uma barra de navegação que permite transitar entre as diferentes telas. Por fim, nessa tela, o avaliador poderá utilizar o "scrol
+
+l" (deslizar a tela para visualizar conteúdo adicional).
 
 # Navegação - Sobre a empresa
 
-<img width="500" src="https://github.com/user-attachments/assets/58dcb4da-4d6b-4b54-9fb4-eda2e0f7831a">
+<img width="500" src="https://github.com/user-attachments/assets/c76a8449-f7b7-43af-a61a-def15a6436fd">
 
 #### Finalidade da Tela
 
