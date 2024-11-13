@@ -8,7 +8,7 @@ Como parte inicial do desenvolvimento, foram feitos o protótipo e o diagrama de
 
 ## Main e Home
 
-A "Main" é o arquivo principal do projeto, sento uma tela que exibe as páginas de "Home" e "Obras" por meio de um "IndexedStack" com ligação na "BottomNavigationBar" por meio de uma variável chamada "opcaoSelecionada", que muda conforme o usuário pressiona o botão da página desejada. Já a "Home" é a primeira página do "IndexedStack", consequentemente é a primeira que aparece ao abrir o aplicativo, e ela contém um "TextButton" com o nome do Yoshitaka que leva para a página de sua biografia, um "CarouselSlider" com fotos do artista, um widget "Text" com uma breve introdução e um "ElevatedButton" que encaminha para uma tela sobre Final Fantasy, o jogo pelo qual Yoshitaka ficou conhecido por colaborar.
+A "Main" é o arquivo principal do projeto, sento uma tela que exibe as páginas de "Home" e "Obras" por meio de um "IndexedStack" com ligação na "BottomNavigationBar" por meio de uma variável chamada "opcaoSelecionada", que muda conforme o usuário pressiona o botão da página desejada. Já a "Home" é a primeira página do "IndexedStack", consequentemente é a primeira que aparece ao abrir o aplicativo, e ela contém um "TextButton" com o nome do Yoshitaka que leva para a página de sua biografia, um "CarouselSlider" com fotos do artista conectado com um "DotsIndicator", um widget "Text" com uma breve introdução e um "ElevatedButton" que encaminha para uma tela sobre Final Fantasy, o jogo pelo qual Yoshitaka ficou conhecido por colaborar.
 
 ### BottomNavigationBar
 
@@ -71,6 +71,8 @@ body: IndexedStack(
 
 ### TextButton
 
+Como citado anteriormente, este widget é utilizado para encaminhar o usuário para a tela "Biografia", passando argumentos para a tela seguinte (neste caso, o argumento passado é a instância "yAmano" da classe Yoshitaka.
+
 ```
 TextButton(
   onPressed: () => Navigator.push(
@@ -93,6 +95,45 @@ TextButton(
    ),
 ),
 ```
+
+### CarouselSlider
+
+Como dito anteriormente, o "CarouselSlider" possui imagens do artista Yoshitaka Amano e o usuário pode interagir com este carrossel, passando manualmente cada imagem, assim como também pode apenas deixar as fotos passarem.
+
+```
+CarouselSlider(
+  options: CarouselOptions(
+    autoPlay: true,
+    autoPlayAnimationDuration: const Duration(seconds: 3),
+    autoPlayInterval: const Duration(seconds: 6),
+    aspectRatio: 1.7,
+    enlargeCenterPage: true,
+    onPageChanged: (index, reason){
+      setState((){
+        currentIndex = index;
+      });
+    }
+  ),
+  items: [
+    Image.asset(yAmano.img[2], height: 300, width: 300,),
+    Image.asset(yAmano.img[3], height: 1000, width: 1000,),
+    Image.asset(yAmano.img[4], height: 300, width: 300,),
+    Image.asset(yAmano.img[5], height: 300, width: 300,),
+  ],
+),
+```
+
+### DotsIndicator
+
+O "DotsIndicator" está conectado com o "CarouselSlider" por meio de uma variável nomeada "currentIndex" que, em uma função vazia no "onPageChanged" do widget de carrossel, se iguala a uma variável "index" e altera seu numero, assim, também mudando o valor de "currentIndex" juntamente do ponto do "DotsIndicator".
+
+```
+DotsIndicator(
+  dotsCount: 4,
+  position: currentIndex.toDouble(),
+),
+```
+
 ## Obras
 
 Esta página é a segunda página da aplicação (seguindo a "BottomNavigationBar") e tem a intensão de explicar e expor as obras de Yoshitaka, ela um título e subtítulo (os dois são widgets "Text"), possui diversos "CarouselSlider" com título e descrição (ambos também são widgets "Text").
@@ -107,7 +148,7 @@ A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo n
 
 ### Text
 
-
+Este widget exibe textos, neste caso é o título da página, mas ao longo de todo o aplicativo este widget tem os mais variados usos.
 
 ```
 Text(
@@ -121,7 +162,7 @@ Text(
 
 ### Image
 
-
+Este icon exibe 
 
 ```
 Image.asset(
