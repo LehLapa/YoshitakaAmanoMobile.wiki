@@ -95,19 +95,86 @@ TextButton(
 ```
 ## Obras
 
-
+Esta página é a segunda página da aplicação (seguindo a "BottomNavigationBar") e tem a intensão de explicar e expor as obras de Yoshitaka, ela um título e subtítulo (os dois são widgets "Text"), possui diversos "CarouselSlider" com título e descrição (ambos também são widgets "Text").
 
 ##  Biografia
 
-
+Esta tela tem o intuito de se aprofundar na história de Yoshitaka Amano, sendo separada em dois "setores": sua história e empresas com as quais ele trabalhou. Na parte que se refere à história do desenhista, são dois widgets de texto, um com o título e outro com a biografia, e um "ElevatedButton" que encaminha para o site oficial do artista. Já a parte que retrata as empresas onde Yoshitaka trabalhou, são um widget de texto com o título e um "ListView" que exibe todas as empresas com a logo da empresa, seu nome e como o artista trabalhou na empresa.
 
 ## Final Fantasy
 
+A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo nome e possui o intuito dde se aprofundar em tal, isso se dá pela utilização de widgets "Text", "Image", "ElevatedButton", "VideoPlayer" e "IconButton".
 
+### Text
+
+
+
+```
+Text(
+  yAmano.textosPags[8],
+  style: TextStyle(
+    fontSize: 35,
+    fontFamily: 'FinalFantasy'
+  ),
+),
+```
+
+### Image
+
+
+
+```
+Image.asset(
+  finalFant[i].imgs[0],
+  height: 300,
+  width: 300,
+),
+```
+
+### ElevatedButton
+
+
+
+```
+ElevatedButton(
+  onPressed: isVoltarDisable ? null : () => voltar(),
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+),
+```
+
+### VideoPlayer
+
+
+
+```
+AspectRatio(
+  aspectRatio: _videoPlayerController.value.aspectRatio,
+  child: VideoPlayer(_videoPlayerController)
+),
+```
+
+### IconButton
+
+
+
+```
+IconButton(
+  icon: Icon(
+    isTocando
+      ? finalFant[0].icons[2]
+      : finalFant[0].icons[1],
+    color: Colors.black,
+  ),
+  onPressed: (){
+    _playVideo();
+  },
+),
+```
 
 ## Empresas
 
-
+Esta tela é reservada para falar sobre as empresas com quem Yoshitaka fez parcerias.
 
 # Alterações Implementadas ao Aplicativo
 
