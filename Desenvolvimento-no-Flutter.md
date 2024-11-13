@@ -69,6 +69,30 @@ body: IndexedStack(
 )
 ```
 
+### TextButton
+
+```
+TextButton(
+  onPressed: () => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (context) => const BioPag(),
+      settings: RouteSettings(
+        arguments: yAmano
+      )
+    ),
+  ),
+  child: Text(
+    yAmano.nome,
+    style: const TextStyle(
+      color: Colors.black, 
+      fontFamily: 'FinalFantasy',
+      fontSize: 55,
+    ),
+    textAlign: TextAlign.center,
+   ),
+),
+```
 ## Obras
 
 
