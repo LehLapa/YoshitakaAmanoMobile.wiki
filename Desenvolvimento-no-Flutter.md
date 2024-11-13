@@ -162,7 +162,7 @@ Text(
 
 ### Image
 
-Este icon exibe 
+Este widget exibe imagens 
 
 ```
 Image.asset(
@@ -174,7 +174,7 @@ Image.asset(
 
 ### ElevatedButton
 
-
+Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i"
 
 ```
 ElevatedButton(
@@ -182,11 +182,16 @@ ElevatedButton(
   style: ButtonStyle(
     backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
 ),
+ElevatedButton(
+  onPressed: isAvancarDisable ? null : () => avancar(),
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+),
 ```
 
 ### VideoPlayer
 
-
+Este widget exibe o vídeo sobre Final Fantasy.
 
 ```
 AspectRatio(
@@ -197,7 +202,7 @@ AspectRatio(
 
 ### IconButton
 
-
+Este widget tem a função de pausar e dar play no vídeo sobre Final Fantasy, também mudando o ícone conforme uma variável do tipo bool que verifica se o vídeo está tocando ou não (se estiver tocando, o ícone de pause é exibido, e se não estiver, o ícone mostrado é o de play).
 
 ```
 IconButton(
