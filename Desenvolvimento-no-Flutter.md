@@ -67,7 +67,7 @@ body: IndexedStack(
 
 #### Home
 
-A "Home" é a primeira página que aparece  
+A "Home" é a primeira página que aparece ao abrir o aplicativo, 
 
 ### Obras
 
