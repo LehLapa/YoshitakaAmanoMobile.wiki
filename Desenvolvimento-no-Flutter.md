@@ -8,7 +8,11 @@ Como parte inicial do desenvolvimento, foram feitos o protótipo e o diagrama de
 
 ## Main e Home
 
-A "Main" é o arquivo principal do projeto, sento uma tela que exibe as páginas de "Home" e "Obras" por meio de um "IndexedStack" com ligação na "BottomNavigationBar" por meio de uma variável chamada "index", que muda conforme o usuário pressiona o botão da página desejada. Já a "Home" 
+A "Main" é o arquivo principal do projeto, sento uma tela que exibe as páginas de "Home" e "Obras" por meio de um "IndexedStack" com ligação na "BottomNavigationBar" por meio de uma variável chamada "opcaoSelecionada", que muda conforme o usuário pressiona o botão da página desejada. Já a "Home" é a primeira página do "IndexedStack", consequentemente é a primeira que aparece ao abrir o aplicativo, e ela contém um "TextButton" com o nome do Yoshitaka que leva para a página de sua biografia, um "CarouselSlider" com fotos do artista, um widget "Text" com uma breve introdução e um "ElevatedButton" que encaminha para uma tela sobre Final Fantasy, o jogo pelo qual Yoshitaka ficou conhecido por colaborar.
+
+### BottomNavigationBar
+
+Este foi o método de navegação escolhido para ser o principal de nossa aplicação e, como explicado de maneira breve anteriormente, ele está conectado em um "IndexedStack" por meio de uma variável nomeada "opcaoSelecionada", de modo que existe uma alteração de estado ao que o usuário clica no ícone da tela desejada. Este widget possui um fundo gradiente, feito por meio de um "BoxDecoration" junto de um "LinearGradient" com tons amarelados.
 
 ```
 bottomNavigationBar: Stack(
@@ -51,6 +55,10 @@ bottomNavigationBar: Stack(
 ),
 ```
 
+### IndexedStack
+
+Como explicado anteriormente, quando o usuário aperta no ícone desejado na "BottomNavigationBar", a variável muda o seu valor e, portanto, o "IndexedStack" apresenta a tela que possui aquele valor de index.
+
 ```
 body: IndexedStack(
   index: opcaoSelecionada,
@@ -74,4 +82,8 @@ body: IndexedStack(
 
 
 ## Empresas
+
+
+
+# Alterações Implementadas ao Aplicativo
 
