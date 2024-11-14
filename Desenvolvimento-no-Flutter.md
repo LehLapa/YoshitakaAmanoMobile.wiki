@@ -134,6 +134,17 @@ DotsIndicator(
 ),
 ```
 
+### Text
+
+```
+Text(
+  yAmano.textosPags[5],
+  textAlign: TextAlign.center,
+  style: TextStyle(
+    fontFamily: 'Ledger',
+  ),
+),
+```
 ## Obras
 
 Esta página é a segunda página da aplicação (seguindo a "BottomNavigationBar") e tem a intensão de explicar e expor as obras de Yoshitaka, ela um título e subtítulo (os dois são widgets "Text"), possui diversos "CarouselSlider" com título e descrição (ambos também são widgets "Text").
