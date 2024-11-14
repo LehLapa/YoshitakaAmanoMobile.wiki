@@ -162,7 +162,7 @@ Text(
 
 ### Image
 
-Este widget exibe imagens 
+Este widget exibe imagens locais por meio de assets definidos no pubspec.yaml, é definido também o seu tamanho.
 
 ```
 Image.asset(
@@ -174,7 +174,7 @@ Image.asset(
 
 ### ElevatedButton
 
-Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i"
+Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i" e o botão vc verifica, ao pressioná-lo, se a variável bool é verdadeira e se for, o botão é desabilitado, caso contrário o usuário ainda pode o apertar.
 
 ```
 ElevatedButton(
@@ -191,7 +191,7 @@ ElevatedButton(
 
 ### VideoPlayer
 
-Este widget exibe o vídeo sobre Final Fantasy.
+Este widget exibe o vídeo sobre Final Fantasy, que pode ser controlado pelo IconButton abaixo.
 
 ```
 AspectRatio(
@@ -202,7 +202,7 @@ AspectRatio(
 
 ### IconButton
 
-Este widget tem a função de pausar e dar play no vídeo sobre Final Fantasy, também mudando o ícone conforme uma variável do tipo bool que verifica se o vídeo está tocando ou não (se estiver tocando, o ícone de pause é exibido, e se não estiver, o ícone mostrado é o de play).
+Este widget tem a função de pausar e dar play no vídeo sobre Final Fantasy, também mudando o ícone conforme uma variável do tipo bool, verificando se o vídeo está tocando ou não (se estiver tocando, o ícone de pause é exibido, e se não estiver, o ícone mostrado é o de play).
 
 ```
 IconButton(
@@ -224,3 +224,8 @@ Esta tela é reservada para falar sobre as empresas com quem Yoshitaka fez parce
 
 # Alterações Implementadas ao Aplicativo
 
+Algumas escolhas feitas na prototipagem acabaram sofrendo alterações por diversos motivos.
+
+## Main e Home
+
+Por conta de erros de passagem de argumentos e outros problemas técnicos, a tela de biografia de Yoshitaka saiu da "BottomNavigationBar" e passou a ter um caminho pela Home, a qual também teve alteração em decorrência desses fatores, visto que o nome do artista deixou de ser um widget simples de texto, passando a ser um "TextButton".
