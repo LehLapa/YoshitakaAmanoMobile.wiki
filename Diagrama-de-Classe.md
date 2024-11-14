@@ -16,4 +16,8 @@ A classe “Empresa” apresenta o nome da empresa, imagem da logo, as funções
 
 # Diagrama de Classes
 
-<img width="900" src="https://github.com/user-attachments/assets/b350f5c8-9260-4b1a-87e5-256cbe5aa0bc">
+<img width="900" src="https://github.com/user-attachments/assets/a5963859-88b7-4e4b-83f2-a6dfd2fb91ce">
+
+
+
+
