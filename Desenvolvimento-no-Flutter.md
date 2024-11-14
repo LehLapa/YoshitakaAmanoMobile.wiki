@@ -229,3 +229,10 @@ Algumas escolhas feitas na prototipagem acabaram sofrendo alterações por diver
 ## Main e Home
 
 Por conta de erros de passagem de argumentos e outros problemas técnicos, a tela de biografia de Yoshitaka saiu da "BottomNavigationBar" e passou a ter um caminho pela Home, a qual também teve alteração em decorrência desses fatores, visto que o nome do artista deixou de ser um widget simples de texto, passando a ser um "TextButton".
+
+## Final Fantasy
+
+
+
+## Biografia
+
