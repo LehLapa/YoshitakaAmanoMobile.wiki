@@ -136,6 +136,8 @@ DotsIndicator(
 
 ### Text
 
+Este widget contextualiza o usuário sobre o artista que baseia a aplicação.
+
 ```
 Text(
   yAmano.textosPags[5],
@@ -145,6 +147,34 @@ Text(
   ),
 ),
 ```
+
+### ElevatedButton
+
+```
+ElevatedButton(
+  onPressed: () => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (context) => FinalFantasyPag(),
+      settings: RouteSettings(
+        arguments: yAmano,
+      )
+    )
+  ),
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+  ),
+  child: Text(
+    yAmano.textosPags[7],
+    style: TextStyle(
+      color: Colors.black,
+      fontFamily: 'Lora',
+      fontWeight: FontWeight.w700,
+    ),
+  ),
+),
+```
+
 ## Obras
 
 Esta página é a segunda página da aplicação (seguindo a "BottomNavigationBar") e tem a intensão de explicar e expor as obras de Yoshitaka, ela um título e subtítulo (os dois são widgets "Text"), possui diversos "CarouselSlider" com título e descrição (ambos também são widgets "Text").
