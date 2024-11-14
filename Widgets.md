@@ -1,9 +1,9 @@
 Nessa guia, será apresentado os widgets que vamos utilizar, suas respectivas descrições e parâmetros.
 
-- (1) Icon  
+- (1) IconButton  
 - (2) Text 
 - (3) Image 
-- (4) ListView
+- (4) TextButton
 - (5) BottomNavegationBar
 - (6) Container
 - (7) CarouselView
@@ -56,41 +56,29 @@ Image.asset(
 ),
 ```
 
-## ListView
-
-O widget ListView cria uma lista rolável, ideal para exibir muitos itens de forma organizada, como textos ou imagens, quando o conteúdo não cabe todo na tela de uma vez.
-
+## TextButton
 ```
-child:ListView.builder(
-  itemCount: , // define a quantidade de itens da lista
-  shrinkWrap: ,
-  padding: , // define o espaçamento da lista
-  scrollDirection: , // define a direção da lista
-  controller: , // define o controle da lista
-  clipBehavior: ,
-  itemBuilder: (BuildContext ctx, index){
-    return Card( 
-      child: ListTile(
-        leading: CircleAvatar(backgroundImage: AssetImage(exemplo[index].img),), // define uma imagem para ficar na frente do card
-        title: Text(exemplo[index].nome, style: const TextStyle(color: ),), // define o título do item com cor
-        subtitle: Text(exemplo[index].descricao.toString(), style: const TextStyle(color: ),), // define o subtítulo do item com cor
-        hoverColor: , // muda a cor do item ao passar o mouse por cima
-        selectedTileColor: , // define a cor do item selecionado
-        tileColor: , // define a cor de cada item da lista
-        contentPadding: const EdgeInsets.all(5), // define o espaçamento entre o conteúdo do card
-        onTap: () =>  Navigator.push( // quando clica em um dos cards, muda para outra página
-          context,
-          MaterialPageRoute(builder:
-            (context) => const ExemploPag(),
-            settings: RouteSettings( // define configurações para a navegação
-            arguments:exemplo[index], // como argumentos, pega os itens do mesmo index do card da lista exemplo e manda para a página
-            ),
-          ),
-        ),
+TextButton( // Cria um botão de texto interativo
+  onPressed: () => Navigator.push( // Define a ação ao pressionar o botão, que é navegar para uma nova página
+    context, // Passa o contexto atual necessário para o Navigator
+    MaterialPageRoute( // Cria uma rota para a nova página com uma transição material
+      builder: (context) => const BioPag(), // Especifica que o destino é a página BioPag e a torna constante
+      settings: RouteSettings( // Define configurações adicionais da rota
+        arguments: yAmano // Passa o objeto yAmano como argumento para a nova página
       ),
-    );
-  },
-)
+    ),
+  ),
+  child: Text( // Define o conteúdo do botão como um texto
+    yAmano.nome.toUpperCase(), // Mostra o nome de yAmano em letras maiúsculas
+    style: const TextStyle( // Define o estilo do texto
+      color: Colors.black, // Define a cor do texto como preto
+      fontFamily: 'FinalFantasy', // Define a "família" de fonte como 'FinalFantasy'
+      fontSize: 55, // Define o tamanho da fonte como 55
+    ),
+    textAlign: TextAlign.center, // Centraliza o texto dentro do botão
+  ),
+),
+
 ```
 ## BottomNavigationBar
 
