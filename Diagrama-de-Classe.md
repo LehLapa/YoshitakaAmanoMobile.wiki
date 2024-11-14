@@ -1,11 +1,11 @@
 # Estudo de Casos 
 
-**Descrição:**
+## **Descrição:**
 
 Em primeiro plano, o aplicativo se inicia com o título, sendo o nome do artista e um carrossel de fotos dele; em seguida, é apresentada uma breve descrição e um botão que redireciona o usuário para uma página que faz referência ao jogo mais conhecido e contribuído pelo profissional. De volta à tela principal, na parte inferior, são apresentados ícones interativos que conduzem entre a tela Home (página inicial) e Obras Autorais do artista.
 Consecutivamente, ao interagir com o nome “Yoshitaka Amano” exibido, o usuário conhece a biografia do artista e, se preferir, pode ser redirecionado ao site oficial ao clicar no botão exibido. Desse modo, são apresentadas as empresas com as quais Yoshitaka Amano colaborou, em um carrossel de imagens interativas, que ao serem pressionadas, permitem navegar entre as empresas nas quais o artista trabalhou ao longo de sua vida e os jogos da mesma distribuidora que foram enriquecidos pelos conhecimentos de Amano. Por fim, serão apresentadas suas obras autorais, com suas respectivas nomenclaturas, descrições, artes, etc., todas exibidas de maneira dinâmica e consistente.
 
-**Classes:**
+## **Classes:**
 
 **Classe Yoshitaka:**
 
