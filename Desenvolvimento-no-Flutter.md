@@ -14,6 +14,8 @@ A "Main" é o arquivo principal do projeto, sento uma tela que exibe as páginas
 
 Este foi o método de navegação escolhido para ser o principal de nossa aplicação e, como explicado de maneira breve anteriormente, ele está conectado em um "IndexedStack" por meio de uma variável nomeada "opcaoSelecionada", de modo que existe uma alteração de estado ao que o usuário clica no ícone da tela desejada. Este widget possui um fundo gradiente, feito por meio de um "BoxDecoration" junto de um "LinearGradient" com tons amarelados.
 
+Como foi implementado:
+
 ```
 bottomNavigationBar: Stack(
   children: [
@@ -59,6 +61,8 @@ bottomNavigationBar: Stack(
 
 Como explicado anteriormente, quando o usuário aperta no ícone desejado na "BottomNavigationBar", a variável muda o seu valor e, portanto, o "IndexedStack" apresenta a tela que possui aquele valor de index.
 
+Como foi implementado:
+
 ```
 body: IndexedStack(
   index: opcaoSelecionada,
@@ -72,6 +76,8 @@ body: IndexedStack(
 ### TextButton
 
 Como citado anteriormente, este widget é utilizado para encaminhar o usuário para a tela "Biografia", passando argumentos para a tela seguinte (neste caso, o argumento passado é a instância "yAmano" da classe Yoshitaka.
+
+Como foi implementado:
 
 ```
 TextButton(
@@ -100,6 +106,8 @@ TextButton(
 
 Como dito anteriormente, o "CarouselSlider" possui imagens do artista Yoshitaka Amano e o usuário pode interagir com este carrossel, passando manualmente cada imagem, assim como também pode apenas deixar as fotos passarem.
 
+Como foi implementado:
+
 ```
 CarouselSlider(
   options: CarouselOptions(
@@ -127,6 +135,8 @@ CarouselSlider(
 
 O "DotsIndicator" está conectado com o "CarouselSlider" por meio de uma variável nomeada "currentIndex" que, em uma função vazia no "onPageChanged" do widget de carrossel, se iguala a uma variável "index" e altera seu numero, assim, também mudando o valor de "currentIndex" juntamente do ponto do "DotsIndicator".
 
+Como foi implementado:
+
 ```
 DotsIndicator(
   dotsCount: 4,
@@ -137,6 +147,8 @@ DotsIndicator(
 ### Text
 
 Na página "Home", este widget contextualiza o usuário sobre o artista que baseia a aplicação, além de compor a "child" do "TextButton" e do "ElevatedButton".
+
+Exemplo de implementação:
 
 ```
 Text(
@@ -149,6 +161,10 @@ Text(
 ```
 
 ### ElevatedButton
+
+O "ElevatedButton" é usado nesta página para direcionar o usuário para a tela qe fala sobre Final Fantasy.
+
+Como foi implementado:
 
 ```
 ElevatedButton(
@@ -178,6 +194,79 @@ ElevatedButton(
 ## Obras
 
 Esta página é a segunda página da aplicação (seguindo a "BottomNavigationBar") e tem a intensão de explicar e expor as obras de Yoshitaka, ela um título e subtítulo (os dois são widgets "Text"), possui diversos "CarouselSlider" com título e descrição (ambos também são widgets "Text").
+
+### Text
+
+Este widget é usado para títulos e explicações nesta página.
+
+Exemplo de título:
+
+```
+Text(
+  obras[0].categoria.toUpperCase(),
+  style: TextStyle(
+    fontFamily: 'FinalFantasy',
+    fontSize: 35,
+  ),
+),
+```
+
+Exemplo de texto de explicação:
+
+```
+Text(
+  obras[0].descricao,
+  textAlign: TextAlign.justify,
+  style: TextStyle(
+    fontFamily: 'FacultyGlyphic',
+    fontSize: 15,
+  ),
+),
+```
+
+### CarouselSlider
+
+Nesta página, estão diversos carrosséis com imagens selecionadas das "divisórias" que o site do Yoshitaka possui, e assim como o carrossel da "Home", o usuário pode tanto mexer, quanto deixar ele rodar sozinho.
+
+Exemplo de uso:
+
+```
+CarouselSlider(
+  items: [
+    Image.asset(obras[0].img[0]),
+    Image.asset(obras[0].img[1]),
+    Image.asset(obras[0].img[2]),
+    Image.asset(obras[0].img[3]),
+  ],
+  options: CarouselOptions(
+    autoPlay: true,
+    autoPlayAnimationDuration: const Duration(seconds: 3),
+    autoPlayInterval: const Duration(seconds: 6),
+  ),
+),
+```
+
+### ElevatedButton
+
+Nesta página, o "ElevatedButton" direciona o usuário para a "divisória" daquela categoria específica.
+
+```
+ElevatedButton(
+  onPressed: obras[0].abrirCategoria, 
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+  ),
+  child: Text(
+    obras[0].textosPag[2],
+    textAlign: TextAlign.center,
+    style: TextStyle(
+      color: Colors.black,
+      fontFamily: 'Lora',
+      fontWeight: FontWeight.w700,
+    ),
+  )
+),
+```
 
 ##  Biografia
 
