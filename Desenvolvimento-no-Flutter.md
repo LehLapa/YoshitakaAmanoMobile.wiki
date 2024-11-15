@@ -560,7 +560,7 @@ Image.asset(
 
 ### ElevatedButton
 
-Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i" e o botão vc verifica, ao pressioná-lo, se a variável bool é verdadeira e se for, o botão é desabilitado, caso contrário o usuário ainda pode o apertar.
+Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i" e o botão vc verifica, ao pressioná-lo, se a variável bool é verdadeira e se for, o botão é desabilitado, caso contrário o usuário ainda pode o apertar. Este botão é só usado nas páginas de 3 empresas (Square, KSK e Compile Heart), as outras não possuem, pois só tem um projeto que teve colaboração do Amano.
 
 Como foi implementado:
 
@@ -587,7 +587,7 @@ Por conta de erros de passagem de argumentos e outros problemas técnicos, a tel
 
 ## Obras
 
-
+Esta tela teve duas alterações: adição de um botão para cada carrossel que encaminha para a parte do site daquela categoria e adição de um container branco atrás da descrição de cada carrossel para facilitar a leitura.
 
 ## Final Fantasy
 
