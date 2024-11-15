@@ -270,7 +270,115 @@ ElevatedButton(
 
 ##  Biografia
 
-Esta tela tem o intuito de se aprofundar na história de Yoshitaka Amano, sendo separada em dois "setores": sua história e empresas com as quais ele trabalhou. Na parte que se refere à história do desenhista, são dois widgets de texto, um com o título e outro com a biografia, e um "ElevatedButton" que encaminha para o site oficial do artista. Já a parte que retrata as empresas onde Yoshitaka trabalhou, são um widget de texto com o título e um "ListView" que exibe todas as empresas com a logo da empresa, seu nome e como o artista trabalhou na empresa.
+Esta tela tem o intuito de se aprofundar na história de Yoshitaka Amano, sendo separada em dois "setores": sua história e empresas com as quais ele trabalhou. Na parte que se refere à história do desenhista, são quatro widgets de texto, dois para os títulos, um para a biografia e um para a carreira, e um "ElevatedButton" que encaminha para o site oficial do artista. Já a parte que retrata as empresas onde Yoshitaka trabalhou, são um widget de texto com o título e um "CarouselSlider" que exibe todas as empresas com a logo da empresa e, ao clicar, direciona o usuário para a tela sobre a empresa específica.
+
+### Text
+
+Este widget exibe as informações biográficas e os títulos da página.
+
+Exemplo de implementação:
+
+```
+Text(
+  yAmano.bio,
+  textAlign: TextAlign.justify,
+  style: TextStyle(
+    fontFamily: 'FacultyGlyphic',
+    fontSize: 15,
+  ),
+),
+```
+
+### ElevatedButton
+
+Ao clicar no botão, o usuário é redirecionado para o site oficial do artista.
+
+Como foi implementado:
+
+```
+ElevatedButton(
+  onPressed: yAmano.abrirSite,
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+  ),
+  child: Text(
+    yAmano.textosPags[11],
+    textAlign: TextAlign.center,
+    style: TextStyle(
+      color: Colors.black,
+      fontFamily: 'Lora',
+      fontWeight: FontWeight.w700,
+    ),
+  ),
+),
+```
+
+### CarouselSlider
+
+Nesta página, este widget exibe as empresas com as quais Yoshitaka colaborou, mostrando a logo e permitindo o usuário clicar.
+
+Como foi implementado:
+
+```
+CarouselSlider(
+    options: CarouselOptions(
+    autoPlay: true,
+    autoPlayAnimationDuration: const Duration(seconds: 3),
+    autoPlayInterval: const Duration(seconds: 10),
+    onPageChanged: (index, reason) {
+      setState((){
+        currentIndex = index;
+      });
+    },
+  ),
+  items: [
+    IconButton(
+      onPressed: () => navegacao(pags[0]),
+      icon: Image.asset(empresas[0].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[1]),
+      icon: Image.asset(empresas[1].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[2]),
+      icon: Image.asset(empresas[2].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[3]),
+      icon: Image.asset(empresas[3].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[4]),
+      icon: Image.asset(empresas[4].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[5]),
+      icon: Image.asset(empresas[5].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[6]),
+      icon: Image.asset(empresas[6].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[7]),
+      icon: Image.asset(empresas[7].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[8]),
+      icon: Image.asset(empresas[8].imgLogo)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[9]),
+      icon: Image.asset(empresas[9].imgLogo,)
+    ),
+    IconButton(
+      onPressed: () => navegacao(pags[10]),
+      icon: Image.asset(empresas[10].imgLogo)
+    ),
+  ],
+),
+```
 
 ## Final Fantasy
 
@@ -279,6 +387,8 @@ A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo n
 ### Text
 
 Este widget exibe textos, neste caso é o título da página, mas ao longo de todo o aplicativo este widget tem os mais variados usos.
+
+Exemplo de implementação:
 
 ```
 Text(
