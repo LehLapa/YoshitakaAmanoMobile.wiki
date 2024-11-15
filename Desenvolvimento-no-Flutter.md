@@ -413,13 +413,15 @@ CarouselSlider(
 
 ## Final Fantasy
 
-A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo nome e possui o intuito dde se aprofundar em tal, isso se dá pela utilização de widgets "Text", "Image", "ElevatedButton", "VideoPlayer" e "IconButton".
+A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo nome e possui o intuito de se aprofundar em tal, isso se dá pela utilização de widgets "Text", "Image", "ElevatedButton", "VideoPlayer" e "IconButton".
 
 ### Imagens da Tela
 
-![finalfant1](https://github.com/user-attachments/assets/36f3d565-d3f1-4687-b8f1-a5e5a935c715)
-![finalfant2](https://github.com/user-attachments/assets/8b92884c-a891-480b-b009-50173dcb15ca)
-![finalfant3](https://github.com/user-attachments/assets/ad839ecc-7be7-4eda-bd89-2bfc4b7c3b9d)
+![finalfant1](https://github.com/user-attachments/assets/4cfb49fe-16b2-4386-b360-41f31f9e9105)
+
+![finalfant2](https://github.com/user-attachments/assets/8aad96c0-4330-4032-8e66-1c40fae8cd57)
+
+![Uploading finalfant3.png…]()
 
 ### Text
 
@@ -507,12 +509,14 @@ IconButton(
 
 São um total de 11 telas, cada uma se referindo a uma empresa específica com a qual Yoshitaka já trabalho. Inicialmente, essas 11 páginas seriam uma única tela, no entanto, houveram complicações técnicas em relação ao conteúdo da tela (o qual mudaria dependendo de qual empresa o usuário iria escolher), logo a solução acabou sendo criar diversas telas.
 
-A base de todas as telas é a mesma, o nome da empresa ao lado de um "IconButton" que retorna para a "Home", a logo da empresa, a descrição dela e, em seguida, o(s) trabalho(s) que tiveram colaboração de Yoshitaka.
+A base de todas as telas é a mesma, o nome da empresa ao lado de um "IconButton" que retorna para a "Home", a logo da empresa, a descrição dela, como Yoshitaka colaborou com ela e, em seguida, o(s) trabalho(s) que tiveram colaboração de Yoshitaka.
 
 ### Exemplos de Imagens da Tela
 
 ![ksk1](https://github.com/user-attachments/assets/3a78949b-678a-493f-ad65-449344dfcbab)
+
 ![ksk2](https://github.com/user-attachments/assets/80a686e8-a4bb-4dcf-a48f-e7f4755552ab)
+
 ![ksk3](https://github.com/user-attachments/assets/83bd7df1-ab2b-4f09-845a-46036fcc7ee2)
 
 ### IconButton
