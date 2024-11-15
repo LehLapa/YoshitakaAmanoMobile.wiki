@@ -2,6 +2,10 @@
 
 Esta página tem o intuito de detalhar o desenvolvimento do aplicativo mobile sobre o artista japonês Yoshitaka Amano.
 
+# Vídeo do Funcionamento do App
+
+<a href="https://drive.google.com/file/d/1oBmlnFmiNFaqsZhtFy0JqUQWYqh6ufTf/view?usp=drive_link"> Vídeo do App </a>.
+
 # Desenvolvimento
 
 Como parte inicial do desenvolvimento, foram feitos o protótipo e o diagrama de classes, para conferir veja: <a href="https://github.com/LehLapa/YoshitakaAmanoMobile/wiki/Diagrama-de-Classes/"> Wiki sobre o Diagrama de Classes </a> e <a href="https://github.com/LehLapa/YoshitakaAmanoMobile/wiki/Protótipo/"> Wiki sobre o Protótipo </a>. Em seguida, foi criado o projeto no Visual Studio Code utilizando as extensões Flutter e Dart (linguagem usada no projeto).
