@@ -136,7 +136,7 @@ DotsIndicator(
 
 ### Text
 
-Este widget contextualiza o usuário sobre o artista que baseia a aplicação.
+Na página "Home", este widget contextualiza o usuário sobre o artista que baseia a aplicação, além de compor a "child" do "TextButton" e do "ElevatedButton".
 
 ```
 Text(
@@ -261,7 +261,9 @@ IconButton(
 
 ## Empresas
 
-Esta tela é reservada para falar sobre as empresas com quem Yoshitaka fez parcerias.
+São um total de 11 telas, cada uma se referindo a uma empresa específica com a qual Yoshitaka já trabalho. Todas as telas possuem a mesma base
+
+Inicialmente, essas 11 páginas seriam uma única tela, no entanto, houveram complicações técnicas em relação ao conteúdo da tela (o qual mudaria dependendo de qual empresa o usuário iria escolher), logo a solução acabou sendo criar diversas telas.
 
 # Alterações Implementadas ao Aplicativo
 
@@ -273,7 +275,8 @@ Por conta de erros de passagem de argumentos e outros problemas técnicos, a tel
 
 ## Final Fantasy
 
-
+Na tela "Final Fantasy" só ouve uma mudança, que foi a troca da lista para um "carrossel manual", por conta de todas as instâncias da classe Colab para a franquia Final Fantasy terem sido feitas em uma única lista.
 
 ## Biografia
 
+A tela "Biografia" foi a que mais sofreu com alterações, foi adicionado um texto contando sobre toda a carreira de Yoshitaka, a lista que constava com as empresas com as quais ele colaborou foi substituída por um "CarouselSlider" com itens clicáveis que redirecionam, a razão foi um erro que a tela não carregava sob hipótese alguma e a solução foi remover a lista.
