@@ -4,7 +4,7 @@ Esta página tem o intuito de detalhar o desenvolvimento do aplicativo mobile so
 
 # Vídeo do Funcionamento do App
 
-<a href="https://drive.google.com/file/d/1oBmlnFmiNFaqsZhtFy0JqUQWYqh6ufTf/view?usp=drive_link"> Vídeo do App </a>.
+Para mostrar o funcionamento do app, foi gravado um vídeo: <a href="https://drive.google.com/file/d/1oBmlnFmiNFaqsZhtFy0JqUQWYqh6ufTf/view?usp=drive_link"> Vídeo do App </a>.
 
 # Desenvolvimento
 
@@ -13,6 +13,10 @@ Como parte inicial do desenvolvimento, foram feitos o protótipo e o diagrama de
 ## Main e Home
 
 A "Main" é o arquivo principal do projeto, sento uma tela que exibe as páginas de "Home" e "Obras" por meio de um "IndexedStack" com ligação na "BottomNavigationBar" por meio de uma variável chamada "opcaoSelecionada", que muda conforme o usuário pressiona o botão da página desejada. Já a "Home" é a primeira página do "IndexedStack", consequentemente é a primeira que aparece ao abrir o aplicativo, e ela contém um "TextButton" com o nome do Yoshitaka que leva para a página de sua biografia, um "CarouselSlider" com fotos do artista conectado com um "DotsIndicator", um widget "Text" com uma breve introdução e um "ElevatedButton" que encaminha para uma tela sobre Final Fantasy, o jogo pelo qual Yoshitaka ficou conhecido por colaborar.
+
+### Imagem da Tela
+
+![home](https://github.com/user-attachments/assets/2faf8d82-3394-4370-bf6b-c910d9c13503)
 
 ### BottomNavigationBar
 
@@ -199,6 +203,10 @@ ElevatedButton(
 
 Esta página é a segunda página da aplicação (seguindo a "BottomNavigationBar") e tem a intensão de explicar e expor as obras de Yoshitaka, ela um título e subtítulo (os dois são widgets "Text"), possui diversos "CarouselSlider" com título e descrição (ambos também são widgets "Text").
 
+### Imagem da Tela
+
+![obras](https://github.com/user-attachments/assets/2f4a6138-2bdc-41f5-a9ab-373c7b60c54a)
+
 ### Text
 
 Este widget é usado para títulos e explicações nesta página.
@@ -274,7 +282,26 @@ ElevatedButton(
 
 ##  Biografia
 
-Esta tela tem o intuito de se aprofundar na história de Yoshitaka Amano, sendo separada em dois "setores": sua história e empresas com as quais ele trabalhou. Na parte que se refere à história do desenhista, são quatro widgets de texto, dois para os títulos, um para a biografia e um para a carreira, e um "ElevatedButton" que encaminha para o site oficial do artista. Já a parte que retrata as empresas onde Yoshitaka trabalhou, são um widget de texto com o título e um "CarouselSlider" que exibe todas as empresas com a logo da empresa e, ao clicar, direciona o usuário para a tela sobre a empresa específica.
+Esta tela tem o intuito de se aprofundar na história de Yoshitaka Amano, sendo separada em dois "setores": sua história e empresas com as quais ele trabalhou. Na parte que se refere à história do desenhista, são quatro widgets de texto, dois para os títulos, um para a biografia e um para a carreira, e um "ElevatedButton" que encaminha para o site oficial do artista. Já a parte que retrata as empresas onde Yoshitaka trabalhou, são um widget de texto com o título e um "CarouselSlider" que exibe todas as empresas com a logo da empresa e, ao clicar, direciona o usuário para a tela sobre a empresa específica. Além disso, no topo da página está localizado um "IconButton" e o título da página.
+
+### Imagens da Tela
+
+![biografia1](https://github.com/user-attachments/assets/10fcf35c-ff68-4c53-9234-769c2b1e645c)
+![biografia2](https://github.com/user-attachments/assets/469d03ab-66c3-4607-9c21-7d7cd7415980)
+![biografia3](https://github.com/user-attachments/assets/6fc444f5-1bd1-499b-8e15-c97ed53a2aba)
+
+### IconButton
+
+Ao interagir com o botão, o usuário irá retornar para a "Home".
+
+Como foi implementado:
+
+```
+IconButton(
+  onPressed: () => Navigator.pop(context), 
+  icon: Icon(colabs[0].icons[0], color: Colors.black,),
+),
+```
 
 ### Text
 
@@ -388,6 +415,12 @@ CarouselSlider(
 
 A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo nome e possui o intuito dde se aprofundar em tal, isso se dá pela utilização de widgets "Text", "Image", "ElevatedButton", "VideoPlayer" e "IconButton".
 
+### Imagens da Tela
+
+![finalfant1](https://github.com/user-attachments/assets/36f3d565-d3f1-4687-b8f1-a5e5a935c715)
+![finalfant2](https://github.com/user-attachments/assets/8b92884c-a891-480b-b009-50173dcb15ca)
+![finalfant3](https://github.com/user-attachments/assets/ad839ecc-7be7-4eda-bd89-2bfc4b7c3b9d)
+
 ### Text
 
 Este widget exibe textos, neste caso é o título da página, mas ao longo de todo o aplicativo este widget tem os mais variados usos.
@@ -475,6 +508,12 @@ IconButton(
 São um total de 11 telas, cada uma se referindo a uma empresa específica com a qual Yoshitaka já trabalho. Todas as telas possuem a mesma base
 
 Inicialmente, essas 11 páginas seriam uma única tela, no entanto, houveram complicações técnicas em relação ao conteúdo da tela (o qual mudaria dependendo de qual empresa o usuário iria escolher), logo a solução acabou sendo criar diversas telas.
+
+### Exemplos de Imagens da Tela
+
+![ksk1](https://github.com/user-attachments/assets/3a78949b-678a-493f-ad65-449344dfcbab)
+![ksk2](https://github.com/user-attachments/assets/80a686e8-a4bb-4dcf-a48f-e7f4755552ab)
+![ksk3](https://github.com/user-attachments/assets/83bd7df1-ab2b-4f09-845a-46036fcc7ee2)
 
 # Alterações Implementadas ao Aplicativo
 
