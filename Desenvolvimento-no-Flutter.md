@@ -408,6 +408,8 @@ Text(
 
 Este widget exibe imagens locais por meio de assets definidos no pubspec.yaml, é definido também o seu tamanho.
 
+Exemplo de implementação:
+
 ```
 Image.asset(
   finalFant[i].imgs[0],
@@ -419,6 +421,8 @@ Image.asset(
 ### ElevatedButton
 
 Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i" e o botão vc verifica, ao pressioná-lo, se a variável bool é verdadeira e se for, o botão é desabilitado, caso contrário o usuário ainda pode o apertar.
+
+Como foi implementado:
 
 ```
 ElevatedButton(
@@ -437,6 +441,8 @@ ElevatedButton(
 
 Este widget exibe o vídeo sobre Final Fantasy, que pode ser controlado pelo IconButton abaixo.
 
+Como foi implementado:
+
 ```
 AspectRatio(
   aspectRatio: _videoPlayerController.value.aspectRatio,
@@ -447,6 +453,8 @@ AspectRatio(
 ### IconButton
 
 Este widget tem a função de pausar e dar play no vídeo sobre Final Fantasy, também mudando o ícone conforme uma variável do tipo bool, verificando se o vídeo está tocando ou não (se estiver tocando, o ícone de pause é exibido, e se não estiver, o ícone mostrado é o de play).
+
+Como foi implementado:
 
 ```
 IconButton(
@@ -475,6 +483,10 @@ Algumas escolhas feitas na prototipagem acabaram sofrendo alterações por diver
 ## Main e Home
 
 Por conta de erros de passagem de argumentos e outros problemas técnicos, a tela de biografia de Yoshitaka saiu da "BottomNavigationBar" e passou a ter um caminho pela Home, a qual também teve alteração em decorrência desses fatores, visto que o nome do artista deixou de ser um widget simples de texto, passando a ser um "TextButton".
+
+## Obras
+
+
 
 ## Final Fantasy
 
