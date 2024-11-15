@@ -4,7 +4,7 @@ Esta página tem o intuito de detalhar o desenvolvimento do aplicativo mobile so
 
 # Vídeo do Funcionamento do App
 
-Para mostrar o funcionamento do app, foi gravado um vídeo: <a href="https://drive.google.com/file/d/1oBmlnFmiNFaqsZhtFy0JqUQWYqh6ufTf/view?usp=drive_link"> Vídeo do App </a>.
+Para mostrar o funcionamento do app, foi gravado um vídeo: <a href="https://drive.google.com/file/d/1qTPvvtZeGFYiZK7v0wupg53wTCtjrklW/view?usp=drive_link"> Vídeo do App </a>.
 
 # Desenvolvimento
 
@@ -421,7 +421,7 @@ A página "Final Fantasy" se refere à famosa franquia da Square Enix de mesmo n
 
 ![finalfant2](https://github.com/user-attachments/assets/8aad96c0-4330-4032-8e66-1c40fae8cd57)
 
-![Uploading finalfant3.png…]()
+![finalfant3](https://github.com/user-attachments/assets/116c4b84-ab7c-4160-91c7-e90eac040059)
 
 ### Text
 
