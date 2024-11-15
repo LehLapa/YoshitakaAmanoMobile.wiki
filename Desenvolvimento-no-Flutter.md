@@ -505,15 +505,77 @@ IconButton(
 
 ## Empresas
 
-São um total de 11 telas, cada uma se referindo a uma empresa específica com a qual Yoshitaka já trabalho. Todas as telas possuem a mesma base
+São um total de 11 telas, cada uma se referindo a uma empresa específica com a qual Yoshitaka já trabalho. Inicialmente, essas 11 páginas seriam uma única tela, no entanto, houveram complicações técnicas em relação ao conteúdo da tela (o qual mudaria dependendo de qual empresa o usuário iria escolher), logo a solução acabou sendo criar diversas telas.
 
-Inicialmente, essas 11 páginas seriam uma única tela, no entanto, houveram complicações técnicas em relação ao conteúdo da tela (o qual mudaria dependendo de qual empresa o usuário iria escolher), logo a solução acabou sendo criar diversas telas.
+A base de todas as telas é a mesma, o nome da empresa ao lado de um "IconButton" que retorna para a "Home", a logo da empresa, a descrição dela e, em seguida, o(s) trabalho(s) que tiveram colaboração de Yoshitaka.
 
 ### Exemplos de Imagens da Tela
 
 ![ksk1](https://github.com/user-attachments/assets/3a78949b-678a-493f-ad65-449344dfcbab)
 ![ksk2](https://github.com/user-attachments/assets/80a686e8-a4bb-4dcf-a48f-e7f4755552ab)
 ![ksk3](https://github.com/user-attachments/assets/83bd7df1-ab2b-4f09-845a-46036fcc7ee2)
+
+### IconButton
+
+Ao interagir com o botão, o usuário irá retornar para a "Home".
+
+Como foi implementado:
+
+```
+IconButton(
+  onPressed: () => Navigator.pop(context), 
+  icon: Icon(colabs[0].icons[0], color: Colors.black,),
+),
+```
+
+### Text
+
+Este widget exibe textos, neste caso é o título da página e o detalhamento sobre as empresas e os projetos.
+
+Exemplo de implementação:
+
+```
+Text(
+  empresa.nome,
+  style: TextStyle(
+    fontFamily: 'FinalFantasy'
+    fontSize: 35,
+  ),
+),
+```
+
+### Image
+
+Este widget exibe imagens locais por meio de assets definidos no pubspec.yaml, é definido também o seu tamanho.
+
+Exemplo de implementação:
+
+```
+Image.asset(
+  finalFant[i].imgs[0],
+  height: 300,
+  width: 300,
+),
+```
+
+### ElevatedButton
+
+Este widget tem a função de mudar o conteúdo dos textos e imagens específicos conforme uma variável nomeada "i" e o botão vc verifica, ao pressioná-lo, se a variável bool é verdadeira e se for, o botão é desabilitado, caso contrário o usuário ainda pode o apertar.
+
+Como foi implementado:
+
+```
+ElevatedButton(
+  onPressed: isVoltarDisable ? null : () => voltar(),
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+),
+ElevatedButton(
+  onPressed: isAvancarDisable ? null : () => avancar(),
+  style: ButtonStyle(
+    backgroundColor: WidgetStatePropertyAll(Color.fromARGB(255, 215, 185, 116),),
+),
+```
 
 # Alterações Implementadas ao Aplicativo
 
