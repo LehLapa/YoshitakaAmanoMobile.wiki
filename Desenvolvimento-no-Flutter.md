@@ -170,7 +170,7 @@ Text(
 
 ### ElevatedButton
 
-O "ElevatedButton" é usado nesta página para direcionar o usuário para a tela qe fala sobre Final Fantasy.
+O "ElevatedButton" é usado nesta página para direcionar o usuário para a tela que fala sobre Final Fantasy.
 
 Como foi implementado:
 
